@@ -1,5 +1,3 @@
-# Milestone 1
-
 ## 1. System Description
 
 ## 2. Use Case View
