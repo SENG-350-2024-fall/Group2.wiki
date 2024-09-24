@@ -8,6 +8,7 @@
 ![Patient Use Case Diagram](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_1/use_case_diagrams/patient/plantuml.png)
 
 #### Use Case Textual Descriptions
+
 | Use Case                  | UC-Patient-1 View ER Conditions |
 | ------------------------- | - |
 | Description               | View the current wait times of ERs in the patient's area |
@@ -43,6 +44,7 @@
 | Variations (optional)     | **#4.1** **If** the system determines that the patient's condition is critical **then** the system will tell the patient to call 911 or drive to the nearest ER |
 | Non-Functional (optional) | |
 | Issues                    | What are the alternatives? |
+
 ### ii. Doctor
 
 ### iii. Nurse
