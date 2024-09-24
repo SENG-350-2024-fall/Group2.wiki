@@ -45,6 +45,16 @@
 | Non-Functional (optional) | |
 | Issues                    | What are the alternatives? |
 
+| Use Case                  | UC-Patient-3 Register |
+| ------------------------- | - |
+| Description               | Create a new patient account |
+| Actors                    | Patient |
+| Assumptions               | Patient does not already have an account |
+| Steps                     | 1\. Patient tells system that they want to create an account.<br>2\. System displays fields for the patient to fill.<br>3\. Patient fills fields. |
+| Variations (optional)     | |
+| Non-Functional (optional) | |
+| Issues                    | What are the fields? |
+
 ### ii. Doctor
 
 ### iii. Nurse
