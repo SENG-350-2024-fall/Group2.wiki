@@ -62,6 +62,7 @@
 ### iv. App Administrator
 
 | Use Case                  | UC-AppAdmin-1 Add ER                                                                                                                                                                                                                                                        |
+| ------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Description               | Inputs details for new ER that gets added to the ER Map                                                                                                                                                                                                                     |
 | Actors                    | App Admin                                                                                                                                                                                                                                                                   |
 | Assumptions               | App Admin is logged in and has the nessesary details to add new ER                                                                                                                                                                                                          |
