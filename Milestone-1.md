@@ -79,6 +79,11 @@ Doctors should be able to view the criticality of the current patient based on t
 
 ### ii. Doctor
 
+#### Use Case Diagram
+![Patient Use Case Diagram](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_1/use_case_diagrams/Doctor/Doctor%20use%20case%20diagram.png)
+
+#### Use Case Textual Descriptions
+
 | Use Case                  | UC-Doctor-1 Log in|
 | ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Description               | A user can access the system using valid login credentials and each user can see only information relevant to their user type|
