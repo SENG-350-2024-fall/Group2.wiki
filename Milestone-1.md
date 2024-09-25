@@ -79,6 +79,68 @@ Doctors should be able to view the criticality of the current patient based on t
 
 ### ii. Doctor
 
+| Use Case                  | UC-Doctor-1 Log in|
+| ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Description               | A user can access the system using valid login credentials and each user can see only information relevant to their user type|
+| Actors                    | Doctor, Patient, Nurse, IT Administrator, ER Receptionist|
+| Assumptions               | The system is online and reachable|
+| Steps                     | 1\. User navigates to the application login screen<br>2\. User enters their username and password<br>3\. User presses the login button<br>4\. System receives login request and validates credentials<br>5\. System verifies login credentials<br>6\. The user is granted access to their appropriate features<br>and functionality of the system according to their role |
+| Variations (optional)     | #5 System authenticates the user or<br>System returns invalid credential message|
+| Non-Functional (optional) ||
+| Issues                    | How is the user data stored securely? How is active session information stored by the system and in the application?|
+
+| Use Case                  | UC-Doctor-2 Log out|
+| ------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
+| Description               | Sign out of the system|
+| Actors                    | Doctor, Patient, Nurse, IT Administrator, ER Receptionist|
+| Assumptions               | The user is logged in and the system currently maintains an active session for that user|
+| Steps                     | 1\. User clicks the logout button<br>2\. System terminates the session of the user<br>3\. User is redirected to the login screen |
+| Variations (optional)     | #2 No active session is found or<br>The active session is found and terminated|
+| Non-Functional (optional) ||
+| Issues                    | How is the session data stored by the system and on the local instances? How is it securely cleared in both locations?|
+
+| Use Case                  | UC-Doctor-3 View Patient Information|
+| ------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Description| Doctor is able to view all patient information relevant to the appointment|
+| Actors| Doctor|
+| Assumptions| The doctor is signed in to the system|
+| Steps| 1\. Doctor navigates to current patient from the dashboard<br>2\. Doctor selects "View Patient Information"<br>3\. Application retrieves the patient information and presents<br>it to the user |
+| Variations (optional)     ||
+| Non-Functional (optional) ||
+| Issues| What if the system is down? Should the patient information be stored locally, and if so, how?|
+
+| Use Case| UC-Doctor-4 View Patient Queue|
+| ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Description| A doctor is able to view the list of upcoming patients and room numbers associated with them|
+| Actors| Doctor|
+| Assumptions| The doctor is logged in to the system and the system and computer are always online|
+| Steps| 1\. Doctor navigates to the main dashboard<br>2\. Doctor requests to view the current queue from the dashboard<br>3\. System returns queue of patients |
+| Variations (optional)     | #3 System returns up to date queue or<br>System can't be reached and most recently fetched<br>queue is retrieved|
+| Non-Functional (optional) ||
+| Issues| What does the system do if there is no backup of the queue and either the computer in use has no internet or the system is offline?|
+
+| Use Case                  | UC-Doctor-5 View Current Patient|
+| ------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Description               | A doctor views the current patient in the system to view the current condition, room number, and other relevant patient information that can be digested at a glance|
+| Actors                    | Doctor|
+| Assumptions               | Doctor is logged in to the system and the patient queue has at least one patient in it|
+| Steps                     | 1\. Doctor navigates to the patient queue<br>2\. Doctor selects "View Current Patient"<br>3\. The application returns the patient at the top of the<br>queue's room number, condition, and other necessary<br>information |
+| Variations (optional)     | #3 System retrieves the first patient in the queue or<br>System can't be reached and the top of the queue is<br>retrieved locally and the doctor is notified of this|
+| Non-Functional (optional) ||
+| Issues                    | What if new patients are added and should be next in queue, but the system cannot be reached?|
+
+| Use Case Extension | View Medical History Extends UC-Doctor-3 View Patient Information|
+| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Description        | From the patient information page, doctors should have the ability to access potentially relevant medical history|
+| Steps              | 1\. Doctor navigates to a patient's information page<br>2\. Doctor requests patient medical history from the system<br>3\. System returns relevant patient medical history |
+| Issues             | Should this be stored locally on the app? If so, how can this be done securely? How can the transmission of that data be secure?|
+
+| Use Case Extension | View Questionnaire Results Extends UC-Doctor-3 View Patient Information|
+| ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Description        | From the patient information page, doctors should have the ability to view the questionnaire results specifically if the patient filled it out|
+| Steps              | 1\. Doctor navigates to a patient's information page<br>2\. Doctor requests the questionnaire results from the system<br>3\. The system returns questionnaire results |
+| Issues             | What if the patient did not fill out the questionnaire|
+
 ### iii. Nurse
 
 ### iv. App Administrator
@@ -173,3 +235,23 @@ Doctors should be able to view the criticality of the current patient based on t
 ### v. ER Receptionist
 
 ### vi. Shared Use Cases
+
+| Use Case                  | Log in|
+| ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Description               | A user can access the system using valid login credentials and each user can see only information relevant to their user type|
+| Actors                    | Doctor, Patient, Nurse, IT Administrator, ER Receptionist|
+| Assumptions               | The system is online and reachable|
+| Steps                     | 1\. User navigates to the application login screen<br>2\. User enters their username and password<br>3\. User presses the login button<br>4\. System receives login request and validates credentials<br>5\. System verifies login credentials<br>6\. The user is granted access to their appropriate features<br>and functionality of the system according to their role |
+| Variations (optional)     | #5 System authenticates the user or<br>System returns invalid credential message|
+| Non-Functional (optional) ||
+| Issues                    | How is the user data stored securely? How is active session information stored by the system and in the application?|
+
+| Use Case                  | Log out|
+| ------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
+| Description               | Sign out of the system|
+| Actors                    | Doctor, Patient, Nurse, IT Administrator, ER Receptionist|
+| Assumptions               | The user is logged in and the system currently maintains an active session for that user|
+| Steps                     | 1\. User clicks the logout button<br>2\. System terminates the session of the user<br>3\. User is redirected to the login screen |
+| Variations (optional)     | #2 No active session is found or<br>The active session is found and terminated|
+| Non-Functional (optional) ||
+| Issues                    | How is the session data stored by the system and on the local instances? How is it securely cleared in both locations?|
