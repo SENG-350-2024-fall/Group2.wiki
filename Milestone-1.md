@@ -117,6 +117,32 @@
 | Non-Functional (optional) |                                                                                                                                                            |
 | Issues                    |
 
+| Use Case Extension        | UC-AppAdmin-4-1 Edit ER extends UC-AppAdmin-4                                                                                                                                                                          |
+| ------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Change                    | Happens when the Admin clicks "Edit User" within the View User display                                                                                                                                                 |
+| Steps                     | 4\. System turns the information in the view User window from read to edit<br>5\. The edit button turns into a save button<br>6\. Admin can edit any information that is needed to be changed<br>7\. Admin clicks save |
+| Variations (optional)     |                                                                                                                                                                                                                        |
+| Non-Functional (optional) |                                                                                                                                                                                                                        |
+| Issues                    |
+
+| Use Case Extension        | UC-AppAdmin-4-2 Remove ER extends UC-AppAdmin-4                                                                                                                                                          |
+| ------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Change                    | Happens when the Admin clicks "Remove User" within the View User display                                                                                                                                 |
+| Steps                     | 4\. System has a popup which asks you to type "confirm"<br>5\. Admin types "confirm" and clicks "remove"<br>6\. Admin is sent back to main page with a notification that<br>says the User is now removed |
+| Variations (optional)     |                                                                                                                                                                                                          |
+| Non-Functional (optional) |                                                                                                                                                                                                          |
+| Issues                    |
+
+| Use Case                  | UC-AppAdmin-5 Run Metrics                                                                                                                                                                                                                                                   |
+| ------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Description               | Admin can run metrics on the system or a selection of the system to see visualized data on users, triages and ER's                                                                                                                                                          |
+| Actors                    | App Admin                                                                                                                                                                                                                                                                   |
+| Assumptions               | App Admin is logged in                                                                                                                                                                                                                                                      |
+| Steps                     | 1\. Admin selects an ER, a User or "Full Analysis"<br>2\. Admin clicks "Run Metrics"<br>3\. The system gathers the needed data and produces a layout of<br>data visualizations (Charts, tables, graphs, etc.)<br>4\. Admin has the option to email, export or print report. |
+| Variations (optional)     |                                                                                                                                                                                                                                                                             |
+| Non-Functional (optional) |                                                                                                                                                                                                                                                                             |
+| Issues                    |
+
 ### v. ER Receptionist
 
 ### vi. Shared Use Cases
