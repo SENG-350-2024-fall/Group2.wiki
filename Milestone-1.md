@@ -81,6 +81,42 @@
 | Non-Functional (optional) |                                                                                                                                                              |
 | Issues                    |
 
+| Use Case Extension        | UC-AppAdmin-2-1 Edit ER extends UC-AppAdmin-2                                                                                                                                                                        |
+| ------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Change                    | Happens when the Admin clicks "Edit ER" within the View ER display                                                                                                                                                   |
+| Steps                     | 4\. System turns the information in the view ER window from read to edit<br>5\. The edit button turns into a save button<br>6\. Admin can edit any information that is needed to be changed<br>7\. Admin clicks save |
+| Variations (optional)     |                                                                                                                                                                                                                      |
+| Non-Functional (optional) |                                                                                                                                                                                                                      |
+| Issues                    |
+
+| Use Case Extension        | UC-AppAdmin-2-2 Remove ER extends UC-AppAdmin-2                                                                                                                                                        |
+| ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Change                    | Happens when the Admin clicks "Remove ER" within the View ER display                                                                                                                                   |
+| Steps                     | 4\. System has a popup which asks you to type "confirm"<br>5\. Admin types "confirm" and clicks "remove"<br>6\. Admin is sent back to main page with a notification that<br>says the ER is now removed |
+| Variations (optional)     |                                                                                                                                                                                                        |
+| Non-Functional (optional) |                                                                                                                                                                                                        |
+| Issues                    |
+
+| Use Case                  | UC-AppAdmin-3 Add User                                                                                                                                                                                                                    |
+| ------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Description               | Inputs details and role of new User that gets added to the system                                                                                                                                                                         |
+| Actors                    | App Admin                                                                                                                                                                                                                                 |
+| Assumptions               | App Admin is logged in and has the nessesary details to add new user                                                                                                                                                                      |
+| Steps                     | 1\. Admin selects "add new User" button<br>2\. Admin adds name, personal info, contact and role to the new user<br>3\. Admin selects confirm and new User is added<br>4\. The user is contacted regarding their new account in the system |
+| Variations (optional)     |                                                                                                                                                                                                                                           |
+| Non-Functional (optional) |                                                                                                                                                                                                                                           |
+| Issues                    | Admin could add a new User without the permission from the person                                                                                                                                                                         
+
+| Use Case                  | UC-AppAdmin-4 View User                                                                                                                                    |
+| ------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Description               | Information displayed about the User and buttons to edit or remove them                                                                                    |
+| Actors                    | App Admin                                                                                                                                                  |
+| Assumptions               | App Admin is logged in                                                                                                                                     |
+| Steps                     | 1\. Admin searches for user<br>2\. Admin selects "View user"<br>3\. The page now displays information about the user and buttons to<br>edit or remove them |
+| Variations (optional)     |                                                                                                                                                            |
+| Non-Functional (optional) |                                                                                                                                                            |
+| Issues                    |
+
 ### v. ER Receptionist
 
 ### vi. Shared Use Cases
