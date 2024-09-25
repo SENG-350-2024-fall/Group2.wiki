@@ -61,6 +61,11 @@
 
 ### iv. App Administrator
 
+#### Use Case Diagram
+![Patient Use Case Diagram](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_1/use_case_diagrams/App%20Admin/App%20Administrator%20Use%20Cases.png)
+
+#### Use Case Textual Descriptions
+
 | Use Case                  | UC-AppAdmin-1 Add ER                                                                                                                                        |
 | ------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Description               | Inputs details for new ER that gets added to the ER Map                                                                                                     |
