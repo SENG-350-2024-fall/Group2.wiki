@@ -33,7 +33,7 @@ Doctors should be able to view the criticality of the current patient based on t
 
 | Use Case                  | UC-Patient-1 View ER Conditions |
 | ------------------------- | - |
-| Description               | View the current wait times of ERs in the patient's area |
+| Description               | View the current wait times of ERs in the patient's aea |
 | Actors                    | Patient |
 | Assumptions               | Patient is logged in |
 | Steps                     | 1\. Patient tells system that they want to view ER conditions.<br>2\. System displays ERs in the area and their wait times |
@@ -237,7 +237,77 @@ Doctors should be able to view the criticality of the current patient based on t
 | Non-Functional (optional) |                                                                                                                                                                                                                                                                             |
 | Issues                    |
 
-### v. ER Receptionist
+### v. ER Staff
+
+| Use Case                  | UC-ERStaff-1 Update ER Wait Times                                                                                                                                                                                                                                                                                      |
+| ------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Description               | ER staff can update ER wait times                                                                                                                                                                                                                                                                                      |
+| Actors                    | ER Staff                                                                                                                                                                                                                                                                                                               |
+| Assumptions               | App has been logged into by the ER Staff and they are working in their homepage.                                                                                                                                                                                                                                      |
+| Steps                     | 1\. ER Staff selects the "Update wait times"<br>2\. ER Staff is presented with all ER's and there current wait times<br>3\. ER Staff selects the ER room time they wish to change<br>4\. ER Staff changes the time accordingly and presses enter to confirm<br>5\. System sends notification to all patients |
+| Variations (optional)     |                                                                                                                                                                                                                                                                                                                        |
+| Non-functional (optional) |                                                                                                                                                                                                                                                                                                                        |
+| Issues                    |
+
+| Use Case                  | UC-ERStaff-2 Confirm ER Appointment                                                                           |
+| ------------------------- | ------------------------------------------------------------------------------------------------------------- |
+| Description               | ER Staff can confirm requested appointments                                                                   |
+| Actors                    | ER Staff                                                                                                      |
+| Assumptions               | App has been logged into by ER Staff and they are working within their homepage                               |
+| Steps                     | 1\. ER Staff selects new patients<br>2\. ER Staff selcts confirm patient<br>3\. Patient is notified by system |
+| Variations (optional)     |                                                                                                               |
+| Non-functional (optional) |                                                                                                               |
+| Issues                    | Multiple requested appointments from one patient                                                              |
+
+| Use Case                  | UC-ERStaff-3 Manage Patient Triage                                                                                                                                                                            |
+| ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Description               | ER Staff is able to manage all the patients in the triage                                                                                                                                                     |
+| Actors                    | ER Staff                                                                                                                                                                                                      |
+| Assumptions               | App is logged in by ER Staff and they have selected the triage option form the homepage                                                                                                                       |
+| Steps                     | 1\. ER Staff selects "manage patient"<br>2\. ER Staff chooses follow-up instructions<br>3\. ER Staff adds unique instructions<br>4\. ER Staff clicks "send instructions"<br>5\. System send user instructions |
+| Variations (optional)     |                                                                                                                                                                                                               |
+| Non-functional (optional) |                                                                                                                                                                                                               |
+| Issues                    |
+
+| Use Case                  | UC-ERStaff-4 Appointment Rescheduling                                                                                                                          |
+| ------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Description               | ER Staff is able to reschedule in person patients.                                                                                                                  |
+| Actors                    | ER Staff                                                                                                                                                              |
+| Assumptions               | App is logged in by ER Staff and they are within the manage appointments section                                                                                      |
+| Steps                     | 1\. ER Staff selects reschedule on the right side of a patient's appointment<br>2\. ER Staff enters rescheduling options<br>3\. System send user rescheduling options |
+| Variations (optional)     |                                                                                                                                                                       |
+| Non-functional (optional) |                                                                                                                                                                       |
+| Issues                    |
+
+| Use Case                  | UC-ERStaff-5 Send Critical Care Notification                                                                                        |
+| ------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| Description               | ER Staff can send a critical care notification during an emergency                                                                  |
+| Actors                    | ER Staff                                                                                                                            |
+| Assumptions               | App is logged in by ER Staff and the are within their main menu                                                                     |
+| Steps                     | 1\. ER Staff selects the "critical care" icon<br>2\. ER Staff selects "send notification"<br>3\. System alerts Doctor of urgent need |
+| Variations (optional)     |                                                                                                                                     |
+| Non-functional (optional) |                                                                                                                                     |
+| Issues                    |
+
+| Use Case Extension        | UC-ERStaff-3-1 Add Patient extends UC-ERStaff-3                             |
+| ------------------------- | --------------------------------------------------------------------------- |
+| Description               | ER Staff can add in-person patient to the triage                            |
+| Actors                    | ER Staff                                                                    |
+| Assumptions               | App is logged in by ER Staff and they are within the patient triage         |
+| Steps                     | 1\. ER Staff selects 'add patient"<br>2\. System adds patient to the triage |
+| Variations (optional)     |                                                                             |
+| Non-functional (optional) |                                                                             |
+| Issues                    |
+
+| Use Case Extension        | UC-ERStaff-3-1 Remove Patient extends UC-ERStaff-3                                   |
+| ------------------------- | ------------------------------------------------------------------------------------ |
+| Description               | ER Staff can remove in person patients into triage                                   |
+| Actors                    | ER Staff                                                                             |
+| Assumptions               | App is logged in by ER Staff and they are within the patient triage                  |
+| Steps                     | 1\. ER Staff selects "remove patient"<br>2\. System removes patients from the triage |
+| Variations (optional)     |                                                                                      |
+| Non-functional (optional) |                                                                                      |
+| Issues                    |
 
 ### vi. Shared Use Cases
 
