@@ -41,7 +41,7 @@
 | ------------------------- | - |
 | Change                    | Happens when the system determines that the patient does not need to enter the ER queue |
 | Steps                     | 4\. System displays alternative recommandations to patient. |
-| Variations (optional)     | **#4.1** **If** the system determines that the patient's condition is critical **then** the system will tell the patient to call 911 or drive to the nearest ER |
+| Variations (optional)     | **#4.1** **If** the system determines that the patient's condition is critical<br>**then** the system will tell the patient to call 911 or drive to the nearest ER |
 | Non-Functional (optional) | |
 | Issues                    | What are the alternatives? |
 
