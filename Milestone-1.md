@@ -239,6 +239,9 @@ Doctors should be able to view the criticality of the current patient based on t
 
 ### v. ER Staff
 
+#### Use Case Diagram
+![Patient Use Case Diagram](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_1/use_case_diagrams/ER%20Staff/ERStaff%20Use%20Case%20Diagram.png)
+
 | Use Case                  | UC-ERStaff-1 Update ER Wait Times                                                                                                                                                                                                                                                                                      |
 | ------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Description               | ER staff can update ER wait times                                                                                                                                                                                                                                                                                      |
