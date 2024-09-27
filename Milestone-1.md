@@ -148,6 +148,9 @@ Doctors should be able to view the criticality of the current patient based on t
 
 ### iii. Nurse
 
+#### Use Case Diagram
+![Nurse Use Case Diagram](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_1/use_case_diagrams/nurse/Nurse%20Usecase%20Diagram.PNG)
+
 ### iv. App Administrator
 
 #### Use Case Diagram
