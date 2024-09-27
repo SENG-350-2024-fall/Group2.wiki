@@ -89,10 +89,10 @@ Doctors should be able to view the criticality of the current patient based on t
 | Description               | A user can access the system using valid login credentials and each user can see only information relevant to their user type|
 | Actors                    | Doctor, Patient, Nurse, IT Administrator, ER Receptionist|
 | Assumptions               | The system is online and reachable|
-| Steps                     | 1\. User navigates to the application login screen<br>2\. User enters their username and password<br>3\. User presses the login button<br>4\. System receives login request and validates credentials<br>5\. System verifies login credentials<br>6\. The user is granted access to their appropriate features<br>and functionality of the system according to their role |
+| Steps                     | 1\. User navigates to the application login screen<br>2\. User enters their username and password<br>3\. User presses the login button<br>4\. System verifies login credentials<br>5\. The system grants the user access to their appropriate features and functionality according to their role |
 | Variations (optional)     | #5 System authenticates the user or<br>System returns invalid credential message|
 | Non-Functional (optional) ||
-| Issues                    | How is the user data stored securely? How is active session information stored by the system and in the application?|
+| Issues                    | How is the user data stored securely? How is active session information stored by the system and in the application locally?|
 
 | Use Case                  | UC-Doctor-2 Log out|
 | ------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
@@ -109,7 +109,7 @@ Doctors should be able to view the criticality of the current patient based on t
 | Description| Doctor is able to view all patient information relevant to the appointment|
 | Actors| Doctor|
 | Assumptions| The doctor is signed in to the system|
-| Steps| 1\. Doctor navigates to current patient from the dashboard<br>2\. Doctor selects "View Patient Information"<br>3\. Application retrieves the patient information and presents<br>it to the user |
+| Steps| 1\. Doctor navigates to current patient from the dashboard<br>2\. Doctor selects "View Patient Information"<br>3\. System retrieves the patient information and presents<br>it to the user |
 | Variations (optional)     ||
 | Non-Functional (optional) ||
 | Issues| What if the system is down? Should the patient information be stored locally, and if so, how?|
@@ -129,7 +129,7 @@ Doctors should be able to view the criticality of the current patient based on t
 | Description               | A doctor views the current patient in the system to view the current condition, room number, and other relevant patient information that can be digested at a glance|
 | Actors                    | Doctor|
 | Assumptions               | Doctor is logged in to the system and the patient queue has at least one patient in it|
-| Steps                     | 1\. Doctor navigates to the patient queue<br>2\. Doctor selects "View Current Patient"<br>3\. The application returns the patient at the top of the<br>queue's room number, condition, and other necessary<br>information |
+| Steps                     | 1\. Doctor navigates to the patient queue<br>2\. Doctor selects "View Current Patient"<br>3\. The system returns the patient at the top of the<br>queue's room number, condition, and other necessary<br>information |
 | Variations (optional)     | #3 System retrieves the first patient in the queue or<br>System can't be reached and the top of the queue is<br>retrieved locally and the doctor is notified of this|
 | Non-Functional (optional) ||
 | Issues                    | What if new patients are added and should be next in queue, but the system cannot be reached?|
