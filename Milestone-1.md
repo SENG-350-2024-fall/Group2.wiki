@@ -151,6 +151,56 @@ Doctors should be able to view the criticality of the current patient based on t
 #### Use Case Diagram
 ![Nurse Use Case Diagram](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_1/use_case_diagrams/nurse/Nurse%20Usecase%20Diagram.PNG)
 
+| Use Case                  | UC-Nurse-1 Keep Track of ER Queue                                                                                                                          |
+| ------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Description               | View the queue of patients waiting on treatment for the ER                                                                                                 |
+| Actors                    | Nurse                                                                                                                                                      |
+| Assumptions               | Nurse is logged in                                                                                                                                         |
+| Steps                     | 1\. Nurse accesses patient queue<br>2\. Nurse checks patient wait times and triage status<br>3\. Nurse can adjust order of patients based on provided info |
+| Variations (optional)     |                                                                                                                                                            |
+| Non-Functional (optional) |                                                                                                                                                            |
+| Issues                    |                                                                                                                                                            |
+
+| Use Case                  | UC-Nurse-2 Update ER Wait Time                                                                          |
+| ------------------------- | ------------------------------------------------------------------------------------------------------- |
+| Description               | Nurse updates wait time for the ER in real time                                                         |
+| Actors                    | Nurse updates wait time for the ER in real time                                                         |
+| Assumptions               | Nurse is logged in and can adjust wait times                                                            |
+| Steps                     | 1\. Nurse updates wait time based on the number of patients<br>2\. System informs patients of wait time |
+| Variations (optional)     |                                                                                                         |
+| Non-Functional (optional) |                                                                                                         |
+| Issues                    |                                                                                                         |
+
+| Use Case                  | UC-Nurse-3 Nurse Communicates With Patient                                                                                                                                   |
+| ------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Description               | Nurse talks to patients who are recommended to contact the nurse for advice                                                                                                  |
+| Actors                    | Nurse, Patient                                                                                                                                                               |
+| Assumptions               | The patient has answered the questionnaire and needs further help                                                                                                            |
+| Steps                     | 1\. Nurse views patient's records and questionnaire results<br>2\. Nurse communicates with patient through available means<br>3.Nurse provides further advice to the patient |
+| Variations (optional)     |                                                                                                                                                                              |
+| Non-Functional (optional) |                                                                                                                                                                              |
+| Issues                    |                                                                                                                                                                              |
+
+| Use Case                  | UC-Nurse-4 Nurse Reviews Patient Information                                                                                                   |
+| ------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
+| Description               | The nurse reviews the patients information in the system                                                                                       |
+| Actors                    | Nurse, Doctor                                                                                                                                  |
+| Assumptions               | The patient has completed the questionnaire and has been added to the queue                                                                    |
+| Steps                     | 1, Nurse gets patient triage data and results<br>2\. Nurse observes triage results<br>3\. Nurse gives information to the doctor for suggestion |
+| Variations (optional)     |                                                                                                                                                |
+| Non-Functional (optional) |                                                                                                                                                |
+| Issues                    |                                                                                                                                                |
+
+| Use Case                  | UC-Nurse-5 Nurse Manages Triage Order                                                                                                                        |
+| ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Description               | The nurse prioritizes critical patients in the queue                                                                                                         |
+| Actors                    | Nurse, Doctor                                                                                                                                                |
+| Assumptions               | The nurse is viewing a critical patients questionnaire                                                                                                       |
+| Steps                     | 1\. Nurse observes a critical patients questionnaire<br>2\. Nurse confirms the patients critical status<br>3\. Nurse alerts emergency services and doctor(s) |
+| Variations (optional)     |                                                                                                                                                              |
+| Non-Functional (optional) |                                                                                                                                                              |
+| Issues                    |                                                                                                                                                              |
+
 ### iv. App Administrator
 
 #### Use Case Diagram
