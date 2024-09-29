@@ -151,6 +151,8 @@ Doctors should be able to view the criticality of the current patient based on t
 #### Use Case Diagram
 ![Nurse Use Case Diagram](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_1/use_case_diagrams/nurse/Nurse%20Usecase%20Diagram.PNG)
 
+#### Use Case Textual Descriptions
+
 | Use Case                  | UC-Nurse-1 Keep Track of ER Queue                                                                                                                          |
 | ------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Description               | View the queue of patients waiting on treatment for the ER                                                                                                 |
