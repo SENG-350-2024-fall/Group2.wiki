@@ -153,7 +153,7 @@ Doctors should be able to view the criticality of the current patient based on t
 
 #### Use Case Textual Descriptions
 
-| Use Case                  | UC-Nurse-1 Keep Track of ER Queue                                                                                                                          |
+| Use Case                  | UC-Nurse-1 View ER Queue                                                                                                                         |
 | ------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Description               | View the queue of patients waiting on treatment for the ER                                                                                                 |
 | Actors                    | Nurse                                                                                                                                                      |
@@ -166,14 +166,14 @@ Doctors should be able to view the criticality of the current patient based on t
 | Use Case                  | UC-Nurse-2 Update ER Wait Time                                                                          |
 | ------------------------- | ------------------------------------------------------------------------------------------------------- |
 | Description               | Nurse updates wait time for the ER in real time                                                         |
-| Actors                    | Nurse updates wait time for the ER in real time                                                         |
+| Actors                    | Nurse                                                                                                   |
 | Assumptions               | Nurse is logged in and can adjust wait times                                                            |
 | Steps                     | 1\. Nurse updates wait time based on the number of patients<br>2\. System informs patients of wait time |
 | Variations (optional)     |                                                                                                         |
 | Non-Functional (optional) |                                                                                                         |
-| Issues                    |                                                                                                         |
+| Issues                    | Nurse could set an incorrect time for the wait time.                                                    |
 
-| Use Case                  | UC-Nurse-3 Nurse Communicates With Patient                                                                                                                                   |
+| Use Case                  | UC-Nurse-3 Communicate with patient                                                                                                                                   |
 | ------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Description               | Nurse talks to patients who are recommended to contact the nurse for advice                                                                                                  |
 | Actors                    | Nurse, Patient                                                                                                                                                               |
