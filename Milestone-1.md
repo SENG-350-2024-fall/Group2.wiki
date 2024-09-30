@@ -173,35 +173,35 @@ Doctors should be able to view the criticality of the current patient based on t
 | Non-Functional (optional) |                                                                                                         |
 | Issues                    | Nurse could set an incorrect time for the wait time.                                                    |
 
-| Use Case                  | UC-Nurse-3 Communicate with patient                                                                                                                                   |
-| ------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Description               | Nurse talks to patients who are recommended to contact the nurse for advice                                                                                                  |
-| Actors                    | Nurse, Patient                                                                                                                                                               |
-| Assumptions               | The patient has answered the questionnaire and needs further help                                                                                                            |
-| Steps                     | 1\. Nurse views patient's records and questionnaire results<br>2\. Nurse communicates with patient through available means<br>3.Nurse provides further advice to the patient |
-| Variations (optional)     |                                                                                                                                                                              |
-| Non-Functional (optional) |                                                                                                                                                                              |
-| Issues                    |                                                                                                                                                                              |
+| Use Case                  | UC-Nurse-3 Communicate With Patient                                                                                                                                                               |
+| ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Description               | Nurse talks to patients who are recommended to contact the nurse for advice                                                                                                                       |
+| Actors                    | Nurse, Patient                                                                                                                                                                                    |
+| Assumptions               | The patient has answered the questionaire and needs further help                                                                                                                                  |
+| Steps                     | 1\. Nurse views patient's records and questionaire results<br>2\. System sets up communication between patient and nurse<br>3.Nurse stops connection and marks as resolved after advising patient |
+| Variations (optional)     |                                                                                                                                                                                                   |
+| Non-Functional (optional) |                                                                                                                                                                                                   |
+| Issues                    | System could choose a communication method unsuitable for patient                                                                                                                                 |
 
-| Use Case                  | UC-Nurse-4 Nurse Reviews Patient Information                                                                                                   |
-| ------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Description               | The nurse reviews the patients information in the system                                                                                       |
-| Actors                    | Nurse, Doctor                                                                                                                                  |
-| Assumptions               | The patient has completed the questionnaire and has been added to the queue                                                                    |
-| Steps                     | 1, Nurse gets patient triage data and results<br>2\. Nurse observes triage results<br>3\. Nurse gives information to the doctor for suggestion |
-| Variations (optional)     |                                                                                                                                                |
-| Non-Functional (optional) |                                                                                                                                                |
-| Issues                    |                                                                                                                                                |
-
-| Use Case                  | UC-Nurse-5 Nurse Manages Triage Order                                                                                                                        |
+| Use Case                  | UC-Nurse-4 Review Patient Information                                                                                                                        |
 | ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Description               | The nurse prioritizes critical patients in the queue                                                                                                         |
+| Description               | The nurse reviews the patients information in the system                                                                                                     |
 | Actors                    | Nurse, Doctor                                                                                                                                                |
-| Assumptions               | The nurse is viewing a critical patients questionnaire                                                                                                       |
-| Steps                     | 1\. Nurse observes a critical patients questionnaire<br>2\. Nurse confirms the patients critical status<br>3\. Nurse alerts emergency services and doctor(s) |
+| Assumptions               | The patient has completed the questionaire and has been added to the queue                                                                                   |
+| Steps                     | 1, Nurse gets patient triage data and results from system<br>2\. System displays triage results<br>3\. System communicates nurses observations to the doctor |
 | Variations (optional)     |                                                                                                                                                              |
 | Non-Functional (optional) |                                                                                                                                                              |
 | Issues                    |                                                                                                                                                              |
+
+| Use Case                  | UC-Nurse-5 Manage Triage                                                                                                                                                    |
+| ------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Description               | The nurse prioritizes critical patients in the queue                                                                                                                        |
+| Actors                    | Nurse                                                                                                                                                                       |
+| Assumptions               | The nurse is viewing a critical patients questionaire                                                                                                                       |
+| Steps                     | 1\. Nurse observes a critical patients questionaire in the system<br>2\. Nurse confirms the patients critical status<br>3\. Nurse increases patients priority in the system |
+| Variations (optional)     |                                                                                                                                                                             |
+| Non-Functional (optional) |                                                                                                                                                                             |
+| Issues                    |                                                                                                                                                                             |
 
 ### iv. App Administrator
 
