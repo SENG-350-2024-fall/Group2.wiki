@@ -52,6 +52,12 @@ Textual Description for Sequence Models
 
 Textual Description for State Models
 
+### ii. Nurse - State
+
+![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_2/state_diagrams/stateNurse.png)
+
+Textual Description for Nurse State Model
+
 ## 8. Entity Relationship Model
 
 ![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_2/MattDiagrams/Database%20ER%20diagram%20(crow's%20foot).png)
