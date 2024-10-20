@@ -66,4 +66,6 @@ Textual Description for Entity Relationship Model
 
 ## 10. Deployment Model
 
+![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_2/Brandon_Diagrams/Deployment.png)
+
 Textual description for deployment diagram
