@@ -74,4 +74,4 @@ Textual Description for Entity Relationship Model
 
 ![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_2/Brandon_Diagrams/Deployment.png)
 
-Textual description for deployment diagram
+**Textual Description:** This diagram displays how the Virtual ER system's software and hardware interacts within the system. The components include the patients connection (web browser), the Virtual ER server (include the questionnaire and the real-time status update service), and the ER system (includes the actor's dashboards). The virtual ER server can connect the patient to the appropriate line (emergency or nurse).
