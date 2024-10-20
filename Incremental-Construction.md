@@ -1,0 +1,1 @@
+Describe the construction goals for the three sprints (Milestone 2, Milestone 3 and Milestone 4). Before submission, report what was achieved regarding the Milestone 2 goals and which adjustments you had to shift to Milestone 3 goals (if any).
