@@ -8,6 +8,15 @@ This section is meant to outline our three major design and construction sprints
 - Admin page UI (complete)
 - Patient page UI (complete)
 
+## Milestone 2 Achieved
+- Installation/setup of web application tools, deciding on UI component library
+- Login/Logout Page
+- Basic main page UI
+- Healthcare Professional UI
+- Admin page UI
+- Patient page UI
+- View Patient Queue
+
 As of Milestone 2, we are making very strong progress and are on schedule if not slightly ahead. Our plan for Milestone 2 was to implement only the UI aspects of each page, but we have added some more basic functionality than that as well, including some of our buttons doing their intended functions. We have also started work on some Milestone 3 goals, including viewing the patient queue as a healthcare professional. For example, our header component has a logout button that redirects the user to the login page. Our code has been demonstrated in the lab already.
 
 ## Milestone 3 Goals
@@ -20,10 +29,16 @@ As of Milestone 2, we are making very strong progress and are on schedule if not
 - View current patient
 - View Patient Queue (complete)
 
-## Milestone 3 Goals
+## Milestone 3 Achieved
+To be added at the end of milestone
+
+## Milestone 4 Goals
 - View patient info
 - View questionnaire results
 - Manage patients in triage
 - Add to triage
 - Remove from triage
 - Update ER wait times
+
+## Milestone 4 Achieved
+To be added at the end of milestone
