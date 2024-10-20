@@ -125,3 +125,10 @@ Textual Description for Entity Relationship Model
 - Healthcare Professional state diagram (labeled doctor, but goes through the UI states as that is what I worked on)
 - Activity diagram
 - Textual descriptions for those sections
+- Incremental Construction page
+
+### Brandon
+- Doctor, Nurse, Patient, IT Administrator, and ER Receptionist collaboration diagrams and textual description
+- Nurse sequence diagram and textual description
+- Nurse state diagram and textual description
+- Deployment diagram and textual description
