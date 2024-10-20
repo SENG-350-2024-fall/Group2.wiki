@@ -44,6 +44,19 @@ Textual Description for Sequence Models
 
 **Textual Description:** This diagram shows how the nurse actor interacts with the system. The nurse accesses their dashboard where they can view patient information, assess the patients condition, determine communication method for patient (not critical, emergency, or escalate).
 
+### iii. Doctor - Sequence
+
+![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_2/sequence_diagrams/Doctor%20Sequence%20Diagram%20-%20View%20Current%20Patient.png)
+
+**Textual Description:** This sequence diagram represents the workflow for a doctor interacting with the healthcare professional dashboard. It demonstrates the general use cases and set of steps necessary from logging in to viewing patient data and the patient queue. It also shows how the healthcare dashboard will interact with other aspects of our system such as the local cache of data stored within the application, and the ER Data database for a respective doctor’s emergency room.  The process starts with authentication with the login server, followed by a query to populate the patient queue. From here, the doctor may choose to view the current patient’s information. This is the general workflow for a doctor using the system and is used to visualize system interactions and streamline implementation of data retrieval and display for doctors.
+
+## 5. Activity Diagram
+
+![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_2/SamDiagrams/Activity%20Diagram.png)
+
+
+**Textual Description:** The activity diagram represents the interactions between various actors, in this case doctors, patients, nurses, ER staff, and application administrators in collaboration with the Virtual ER system. In particular, I have shown how they interact with the database, since the UI is modeled in many of our other diagrams such as the sequence diagrams. It maps out workflows like patients taking a virtual triage, doctors accessing the patient queue and data, nurses updating ER wait times, administrators managing the system, and ER staff confirming appointments. The diagram is used to represent responsibilities of each actor and how those processes affect the system, in this case the database, and other actors involved in those responsibilities. App administrators skip the login step in this case as they act more like a super user than someone that would go through the normal webpage interactions. 
+
 ## 6. State Models
 
 ### i. App Admin - Admin Dashboard State
@@ -57,6 +70,12 @@ Textual Description for State Models
 ![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_2/state_diagrams/stateNurse.png)
 
 **Textual Description:** This diagram shows the process for the nurse navigating through the Virtual ER system; The nurse starts as idle, logs in, views patient queue, and handles the patient. 
+
+### iii. Doctor - State
+
+![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_2/state_diagrams/DoctorPageStates.png)
+
+**Textual Description:** This state diagram represents the various states and transitions within a doctor’s dashboard interface, known within our program as the healthcare professional dashboard since it is combined with the ER Staff and Nurse roles as well. It highlights user actions such as removing patients from the patient queue, viewing patient information, and logging out. These actions are represented by arrows that lead to different program states based on the actions that the users perform. Since the healthcare professional page is used mainly to view the patient queue and view patient information, there are not too many states. Every unique process begins from the doctor’s dashboard and then follows a series of choices that can be followed out by the user which lead to different states of the program. Every action from the main dashboard leads to various popups for the user based on their actions.
 
 ## 8. Entity Relationship Model
 
