@@ -97,11 +97,11 @@ Textual Description for State Models
 
 ![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_2/MenoaDiagrams/DFD_level0.png)
 
-**Textual Description:**
+**Textual Description:** The diagram illustrates the interaction between four web pages—Login Page, Medical Professional Page, Admin Page, and Patient Page—and an external database. The Login Page validates user credentials, receiving a response, while the Medical Professional Page requests and retrieves patient records. The Admin Page manages user accounts, receiving confirmation of actions, and the Patient Page queries the database for appointment details. Overall, the external database acts as a central hub, processing requests and returning information to facilitate user interactions within the system.
 
 ![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_2/MenoaDiagrams/DFD_level1.png)
 
-**Textual Description:**
+**Textual Description:** The Level 1 Data Flow Diagram (DFD) outlines the interactions among Patients, Medical Professionals, and Admins with key system components: the Login Process, Medical Professional Page, Admin Page, and Patient Page. In the Login Process, Patients enter their credentials (Action 1.1), which are verified against the Database (Action 1.2). Upon successful authentication, users are redirected to their respective pages based on their roles (Actions 1.4, 1.5, 1.6). The Medical Professional Page enables Medical Professionals to manage the patient queue by adding or removing patients (Actions 2.4, 2.5) and updating requests (Action 2.6), with notifications sent to Patients about changes (Action 2.7). On the Admin Page, Admins update wait times (Action 3.2) and modify core functionalities (Action 3.4), receiving status updates from the Triage System (Action 3.5). The Patient Page allows Patients to view nearby emergency rooms and wait times (Action 4.1), create or remove appointments (Actions 4.2, 4.3), and receive real-time updates (Action 4.7). This DFD effectively illustrates the data flow and interactions necessary for efficient patient management and service access.
 
 ## 8. Entity Relationship Model
 
