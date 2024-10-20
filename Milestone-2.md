@@ -54,11 +54,17 @@ Textual Description for Sequence Models
 
 **Textual Description:** This sequence diagram represents the workflow for a doctor interacting with the healthcare professional dashboard. It demonstrates the general use cases and set of steps necessary from logging in to viewing patient data and the patient queue. It also shows how the healthcare dashboard will interact with other aspects of our system such as the local cache of data stored within the application, and the ER Data database for a respective doctor’s emergency room.  The process starts with authentication with the login server, followed by a query to populate the patient queue. From here, the doctor may choose to view the current patient’s information. This is the general workflow for a doctor using the system and is used to visualize system interactions and streamline implementation of data retrieval and display for doctors.
 
-### iiii. ER Staff - Sequence
+### iv. ER Staff - Sequence
 
 ![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_2/MenoaDiagrams/ERStaff_SequenceImage.png)
 
 **Textual Description:** The sequence diagram outlines the interactions between the ER Staff and the Patient Triage System. The ER Staff begins by entering their credentials into the Login System, which validates them via the Patient Database. After logging in, the ER Staff accesses the Main Page to view patient triage data. When modifying a patient's details, the Triage View retrieves the information from the database and allows updates. Depending on the outcome, the system either displays an error message for a failed update or confirms success. Finally, when removing a patient from triage, the system attempts to delete the record and provides feedback based on whether the deletion was successful, concluding with the ER Staff logging out.
+
+### v. Patient - Do Virtual Triage Sequence
+
+![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_2/sequence_diagrams/patient/plantuml.png)
+
+**Textual Description:** This sequence diagram represents the messages passed between classes when a patient logs in and completes the virtual triage. It also shows the alt flow that depends on the result of the questionnaire.
 
 ## 5. Activity Diagram
 
@@ -87,11 +93,18 @@ Textual Description for State Models
 
 **Textual Description:** This state diagram represents the various states and transitions within a doctor’s dashboard interface, known within our program as the healthcare professional dashboard since it is combined with the ER Staff and Nurse roles as well. It highlights user actions such as removing patients from the patient queue, viewing patient information, and logging out. These actions are represented by arrows that lead to different program states based on the actions that the users perform. Since the healthcare professional page is used mainly to view the patient queue and view patient information, there are not too many states. Every unique process begins from the doctor’s dashboard and then follows a series of choices that can be followed out by the user which lead to different states of the program. Every action from the main dashboard leads to various popups for the user based on their actions.
 
-### iii. ER Staff - State
+### iv. ER Staff - State
 
 ![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_2/MenoaDiagrams/ERStaff_StateImage.png)
 
 **Textual Description:** The state diagram outlines the workflow for ER Staff after logging into the system, starting with the transition to the Main Page. From there, the staff can access the Triage View to see the list of patients waiting for treatment. In this view, they can select a patient to modify, leading to the Modify Patient Form, where they can either update the patient’s details and return to the Triage View or cancel the modification. Additionally, the staff can choose to remove a patient, which prompts a transition to the Remove Patient Confirmation state, allowing them to confirm or cancel the removal, ultimately returning to the Triage View. Lastly, the ER Staff can log out, returning to the Main Page. This diagram effectively illustrates the various states and transitions involved in managing patient information within the ER system.
+
+### v. Patient
+
+![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_2/state_diagrams/patient/plantuml.png)
+
+**Textual Description:** This diagram represents the interfaces the patient can see as states. It shows the actions a patient can take on any screen and what they will see after. \
+It starts from the login screen and it includes the login, register, logout, and triage flows. It also describes the behaviour of the system depending on the outcome of the triage questionnaire.
 
 ## 7. Data Flow Models
 
@@ -110,6 +123,12 @@ Textual Description for State Models
 Textual Description for Entity Relationship Model
 
 ## 9. Component Diagram
+
+![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_2/component_diagram/plantuml.png)
+
+This diagram shows the components of the GUI, Server, and Databases, and how they interact with each other.\
+The three user dashboards can send requests to the RequestHandler, which delegates tasks to the two Controllers. These can update and lookup data directly to and from their respective databases.\
+The Login page can authenticate with the AuthHandler, which can read from the Credentials database.
 
 ## 10. Deployment Model
 
@@ -138,3 +157,9 @@ Textual Description for Entity Relationship Model
 - Level 1 DFD Diagram
 - ER Staff Sequence and State diagrams
 - All according textual descriptions
+
+### Rafael
+- Next.js setup
+- Built the Login page for our web app
+- Patient state and sequence diagram + textual descriptions
+- Component diagram + textual description
