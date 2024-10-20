@@ -1,4 +1,8 @@
-## 1. Class Model
+## 1. Construct incrementally
+
+Included as a separate page, "Incremental Construction"
+
+## 2. Class Model
 
 ![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_2/MattDiagrams/virtualER_ClassDiagram.png)
 
@@ -83,8 +87,19 @@ Textual Description for State Models
 
 Textual Description for Entity Relationship Model
 
+## 9. Component Diagram
+
 ## 10. Deployment Model
 
 ![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_2/Brandon_Diagrams/Deployment.png)
 
 **Textual Description:** This diagram displays how the Virtual ER system's software and hardware interacts within the system. The components include the patients connection (web browser), the Virtual ER server (include the questionnaire and the real-time status update service), and the ER system (includes the actor's dashboards). The virtual ER server can connect the patient to the appropriate line (emergency or nurse).
+
+## 11. Contributions
+
+### Sam
+- Built the Healthcare Professional page for our web application (accessible in our main repo code and shown in lab demo)
+- Doctor sequence diagram
+- Healthcare Professional state diagram (labeled doctor, but goes through the UI states as that is what I worked on)
+- Activity diagram
+- Textual descriptions for those sections
