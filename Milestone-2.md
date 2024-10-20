@@ -54,6 +54,12 @@ Textual Description for Sequence Models
 
 **Textual Description:** This sequence diagram represents the workflow for a doctor interacting with the healthcare professional dashboard. It demonstrates the general use cases and set of steps necessary from logging in to viewing patient data and the patient queue. It also shows how the healthcare dashboard will interact with other aspects of our system such as the local cache of data stored within the application, and the ER Data database for a respective doctor’s emergency room.  The process starts with authentication with the login server, followed by a query to populate the patient queue. From here, the doctor may choose to view the current patient’s information. This is the general workflow for a doctor using the system and is used to visualize system interactions and streamline implementation of data retrieval and display for doctors.
 
+### iiii. ER Staff - Sequence
+
+![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_2/MenoaDiagrams/ERStaff_SequenceImage.png)
+
+**Textual Description:** Add description
+
 ## 5. Activity Diagram
 
 ![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_2/SamDiagrams/Activity%20Diagram.png)
@@ -80,6 +86,22 @@ Textual Description for State Models
 ![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_2/state_diagrams/DoctorPageStates.png)
 
 **Textual Description:** This state diagram represents the various states and transitions within a doctor’s dashboard interface, known within our program as the healthcare professional dashboard since it is combined with the ER Staff and Nurse roles as well. It highlights user actions such as removing patients from the patient queue, viewing patient information, and logging out. These actions are represented by arrows that lead to different program states based on the actions that the users perform. Since the healthcare professional page is used mainly to view the patient queue and view patient information, there are not too many states. Every unique process begins from the doctor’s dashboard and then follows a series of choices that can be followed out by the user which lead to different states of the program. Every action from the main dashboard leads to various popups for the user based on their actions.
+
+### iii. ER Staff - State
+
+![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_2/MenoaDiagrams/ERStaff_StateImage.png)
+
+**Textual Description:**
+
+## 7. Data Flow Models
+
+![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_2/MenoaDiagrams/DFD_level0.png)
+
+**Textual Description:**
+
+![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_2/MenoaDiagrams/DFD_level1.png)
+
+**Textual Description:**
 
 ## 8. Entity Relationship Model
 
