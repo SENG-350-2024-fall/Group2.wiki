@@ -47,3 +47,7 @@ Textual Description for State Models
 ![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_2/MattDiagrams/Database%20ER%20diagram%20(crow's%20foot).png)
 
 Textual Description for Entity Relationship Model
+
+## 10. Deployment Model
+
+Textual description for deployment diagram
