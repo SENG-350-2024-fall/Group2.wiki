@@ -48,7 +48,7 @@ Textual Description for Sequence Models
 
 ![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_2/sequence_diagrams/sequenceNurse.png)
 
-Textual description for Nurse Sequence Model
+**Textual Description:** This diagram shows how the nurse actor interacts with the system. The nurse accesses their dashboard where they can view patient information, assess the patients condition, determine communication method for patient (not critical, emergency, or escalate).
 
 ## 6. State Models
 
