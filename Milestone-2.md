@@ -6,37 +6,29 @@ Textual Description for Class Model
 
 ## 3. Collaboration Models
 
-**Note:** When each actor logs into the Virtual ER system, they are taken to their respective dashboards.
+**Note:** When each actor logs into the Virtual ER System, they are taken to their respective dashboards.
 
 ### i. Doctor Collaboration Model
 
 ![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_2/Brandon_Diagrams/collaborationDoctor.png)
 
-Textual description for doctor
-
 ### ii. Nurse Collaboration Model
 
 ![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_2/Brandon_Diagrams/collaborationNurse.png)
-
-Textual description for nurse
 
 ### iii. Patient Collaboration Model
 
 ![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_2/Brandon_Diagrams/collaborationPatient.png)
 
-Textual description for patient
-
 ### iv. App Administrator Collaboration Model
 
 ![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_2/Brandon_Diagrams/collaborationITAdministrator.png)
-
-Textual description for app administrator
 
 ### v. ER Receptionist Collaboration Model
 
 ![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_2/Brandon_Diagrams/collaborationERReceptionist.png)
 
-Textual description for ER receptionist
+**Textual Description:** These collaboration diagrams show how the different actors interact with their relevant components of the Virtual ER System.
 
 ## 4. Sequence Models
 
