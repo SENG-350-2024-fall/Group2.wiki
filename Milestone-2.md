@@ -62,7 +62,7 @@ Textual Description for State Models
 
 ![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_2/state_diagrams/stateNurse.png)
 
-Textual Description for Nurse State Model
+**Textual Description:** This diagram shows the process for the nurse navigating through the Virtual ER system; The nurse starts as idle, logs in, views patient queue, and handles the patient. 
 
 ## 8. Entity Relationship Model
 
