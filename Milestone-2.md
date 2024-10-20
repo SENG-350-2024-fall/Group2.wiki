@@ -6,6 +6,8 @@ Textual Description for Class Model
 
 ## 3. Collaboration Models
 
+**Note:** When each actor logs into the Virtual ER system, they are taken to their respective dashboards.
+
 ### i. Doctor Collaboration Model
 
 ![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_2/Brandon_Diagrams/collaborationDoctor.png)
