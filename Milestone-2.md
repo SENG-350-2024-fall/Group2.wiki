@@ -54,6 +54,12 @@ Textual Description for Sequence Models
 
 **Textual Description:** This sequence diagram represents the workflow for a doctor interacting with the healthcare professional dashboard. It demonstrates the general use cases and set of steps necessary from logging in to viewing patient data and the patient queue. It also shows how the healthcare dashboard will interact with other aspects of our system such as the local cache of data stored within the application, and the ER Data database for a respective doctor’s emergency room.  The process starts with authentication with the login server, followed by a query to populate the patient queue. From here, the doctor may choose to view the current patient’s information. This is the general workflow for a doctor using the system and is used to visualize system interactions and streamline implementation of data retrieval and display for doctors.
 
+### iiii. ER Staff - Sequence
+
+![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_2/MenoaDiagrams/ERStaff_SequenceImage.png)
+
+**Textual Description:** Add description
+
 ## 5. Activity Diagram
 
 ![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_2/SamDiagrams/Activity%20Diagram.png)
@@ -81,6 +87,22 @@ Textual Description for State Models
 
 **Textual Description:** This state diagram represents the various states and transitions within a doctor’s dashboard interface, known within our program as the healthcare professional dashboard since it is combined with the ER Staff and Nurse roles as well. It highlights user actions such as removing patients from the patient queue, viewing patient information, and logging out. These actions are represented by arrows that lead to different program states based on the actions that the users perform. Since the healthcare professional page is used mainly to view the patient queue and view patient information, there are not too many states. Every unique process begins from the doctor’s dashboard and then follows a series of choices that can be followed out by the user which lead to different states of the program. Every action from the main dashboard leads to various popups for the user based on their actions.
 
+### iii. ER Staff - State
+
+![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_2/MenoaDiagrams/ERStaff_StateImage.png)
+
+**Textual Description:**
+
+## 7. Data Flow Models
+
+![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_2/MenoaDiagrams/DFD_level0.png)
+
+**Textual Description:** The diagram illustrates the interaction between four web pages—Login Page, Medical Professional Page, Admin Page, and Patient Page—and an external database. The Login Page validates user credentials, receiving a response, while the Medical Professional Page requests and retrieves patient records. The Admin Page manages user accounts, receiving confirmation of actions, and the Patient Page queries the database for appointment details. Overall, the external database acts as a central hub, processing requests and returning information to facilitate user interactions within the system.
+
+![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_2/MenoaDiagrams/DFD_level1.png)
+
+**Textual Description:** The Level 1 Data Flow Diagram (DFD) outlines the interactions among Patients, Medical Professionals, and Admins with key system components: the Login Process, Medical Professional Page, Admin Page, and Patient Page. In the Login Process, Patients enter their credentials (Action 1.1), which are verified against the Database (Action 1.2). Upon successful authentication, users are redirected to their respective pages based on their roles (Actions 1.4, 1.5, 1.6). The Medical Professional Page enables Medical Professionals to manage the patient queue by adding or removing patients (Actions 2.4, 2.5) and updating requests (Action 2.6), with notifications sent to Patients about changes (Action 2.7). On the Admin Page, Admins update wait times (Action 3.2) and modify core functionalities (Action 3.4), receiving status updates from the Triage System (Action 3.5). The Patient Page allows Patients to view nearby emergency rooms and wait times (Action 4.1), create or remove appointments (Actions 4.2, 4.3), and receive real-time updates (Action 4.7). This DFD effectively illustrates the data flow and interactions necessary for efficient patient management and service access.
+
 ## 8. Entity Relationship Model
 
 ![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_2/MattDiagrams/Database%20ER%20diagram%20(crow's%20foot).png)
@@ -103,3 +125,10 @@ Textual Description for Entity Relationship Model
 - Healthcare Professional state diagram (labeled doctor, but goes through the UI states as that is what I worked on)
 - Activity diagram
 - Textual descriptions for those sections
+- Incremental Construction page
+
+### Brandon
+- Doctor, Nurse, Patient, IT Administrator, and ER Receptionist collaboration diagrams and textual description
+- Nurse sequence diagram and textual description
+- Nurse state diagram and textual description
+- Deployment diagram and textual description
