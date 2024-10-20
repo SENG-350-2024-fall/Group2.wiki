@@ -6,7 +6,7 @@ Textual Description for Class Model
 
 ## 4. Sequence Models
 
-### App Admin - Add ER Sequence
+### i. App Admin - Add ER Sequence
 
 ![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_2/MattDiagrams/admin_sequence.png)
 
@@ -14,7 +14,7 @@ Textual Description for Sequence Models
 
 ## 6. State Models
 
-### App Admin - Admin Dashboard State
+### i. App Admin - Admin Dashboard State
 
 ![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_2/MattDiagrams/admin_state.png)
 
