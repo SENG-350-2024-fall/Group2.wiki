@@ -1,1 +1,29 @@
-Describe the construction goals for the three sprints (Milestone 2, Milestone 3 and Milestone 4). Before submission, report what was achieved regarding the Milestone 2 goals and which adjustments you had to shift to Milestone 3 goals (if any).
+This section is meant to outline our three major design and construction sprints and the development goals associated with each sprint. Major goals are included beneath each milestone to signify whether we are on pace to meet our goals for a complete application or not. All features that will be included are outlined here based on our design formulation in Milestone 1.
+
+## Milestone 2 Goals
+- Installation/setup of web application tools, deciding on UI component library (complete)
+- Login/Logout Page (complete)
+- Basic main page UI (complete)
+- Healthcare Professional UI (complete)
+- Admin page UI (complete)
+- Patient page UI (complete)
+
+As of Milestone 2, we are making very strong progress and are on schedule if not slightly ahead. Our plan for Milestone 2 was to implement only the UI aspects of each page, but we have added some more basic functionality than that as well, including some of our buttons doing their intended functions. We have also started work on some Milestone 3 goals, including viewing the patient queue as a healthcare professional. For example, our header component has a logout button that redirects the user to the login page. Our code has been demonstrated in the lab already.
+
+## Milestone 3 Goals
+- Register
+- Questionnaire
+- Add/View/Edit/Remove ER Functionality
+- Add/View/Edit/Remove User Functionality
+- Send critical care notification button
+- Unique permissions for each user type
+- View current patient
+- View Patient Queue (complete)
+
+## Milestone 3 Goals
+- View patient info
+- View questionnaire results
+- Manage patients in triage
+- Add to triage
+- Remove from triage
+- Update ER wait times
