@@ -54,12 +54,6 @@ Textual Description for Sequence Models
 
 **Textual Description:** This sequence diagram represents the workflow for a doctor interacting with the healthcare professional dashboard. It demonstrates the general use cases and set of steps necessary from logging in to viewing patient data and the patient queue. It also shows how the healthcare dashboard will interact with other aspects of our system such as the local cache of data stored within the application, and the ER Data database for a respective doctor’s emergency room.  The process starts with authentication with the login server, followed by a query to populate the patient queue. From here, the doctor may choose to view the current patient’s information. This is the general workflow for a doctor using the system and is used to visualize system interactions and streamline implementation of data retrieval and display for doctors.
 
-### iv. Patient - Do Virtual Triage Sequence
-
-![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_2/sequence_diagrams/patient/plantuml.png)
-
-**Textual Description:** This sequence diagram represents the messages passed between classes when a patient logs in and completes the virtual triage. It also shows the alt flow that depends on the result of the questionnaire.
-
 ## 5. Activity Diagram
 
 ![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_2/SamDiagrams/Activity%20Diagram.png)
