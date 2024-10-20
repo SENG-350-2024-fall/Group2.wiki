@@ -58,7 +58,7 @@ Textual Description for Sequence Models
 
 ![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_2/MenoaDiagrams/ERStaff_SequenceImage.png)
 
-**Textual Description:** Add description
+**Textual Description:** The sequence diagram outlines the interactions between the ER Staff and the Patient Triage System. The ER Staff begins by entering their credentials into the Login System, which validates them via the Patient Database. After logging in, the ER Staff accesses the Main Page to view patient triage data. When modifying a patient's details, the Triage View retrieves the information from the database and allows updates. Depending on the outcome, the system either displays an error message for a failed update or confirms success. Finally, when removing a patient from triage, the system attempts to delete the record and provides feedback based on whether the deletion was successful, concluding with the ER Staff logging out.
 
 ## 5. Activity Diagram
 
@@ -91,7 +91,7 @@ Textual Description for State Models
 
 ![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_2/MenoaDiagrams/ERStaff_StateImage.png)
 
-**Textual Description:**
+**Textual Description:** The state diagram outlines the workflow for ER Staff after logging into the system, starting with the transition to the Main Page. From there, the staff can access the Triage View to see the list of patients waiting for treatment. In this view, they can select a patient to modify, leading to the Modify Patient Form, where they can either update the patient’s details and return to the Triage View or cancel the modification. Additionally, the staff can choose to remove a patient, which prompts a transition to the Remove Patient Confirmation state, allowing them to confirm or cancel the removal, ultimately returning to the Triage View. Lastly, the ER Staff can log out, returning to the Main Page. This diagram effectively illustrates the various states and transitions involved in managing patient information within the ER system.
 
 ## 7. Data Flow Models
 
@@ -132,3 +132,9 @@ Textual Description for Entity Relationship Model
 - Nurse sequence diagram and textual description
 - Nurse state diagram and textual description
 - Deployment diagram and textual description
+
+### Menoa
+- Level 0 DFD Diagram
+- Level 1 DFD Diagram
+- ER Staff Sequence and State diagrams
+- All according textual descriptions
