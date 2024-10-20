@@ -4,6 +4,28 @@
 
 Textual Description for Class Model
 
+## 3. Collaboration Models
+
+### i. Doctor Collaboration Model
+
+Textual description for doctor
+
+### ii. Nurse Collaboration Model
+
+Textual description for nurse
+
+### iii. Patient Collaboration Model
+
+Textual description for patient
+
+### iv. App Administrator Collaboration Model
+
+Textual description for app administrator
+
+### v. ER Receptionist Collaboration Model
+
+Textual description for ER receptionist
+
 ## 4. Sequence Models
 
 ### i. App Admin - Add ER Sequence
