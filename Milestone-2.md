@@ -44,6 +44,12 @@ Textual description for ER receptionist
 
 Textual Description for Sequence Models
 
+### ii. Nurse - Sequence
+
+![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_2/sequence_diagrams/sequenceNurse.png)
+
+Textual description for Nurse Sequence Model
+
 ## 6. State Models
 
 ### i. App Admin - Admin Dashboard State
