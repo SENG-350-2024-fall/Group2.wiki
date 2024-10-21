@@ -81,19 +81,19 @@ Included as a separate page, "Incremental Construction"
 
 **Textual Description:** This diagram describes the admin dashboard state and the various state changes that may occur from it. These include opening a particular user or ER view, as well as adding a new ER or User. The states displayed include a confirmation window that opens for removing ERs or users to ensure accidents that could put users at risk don't occur.
 
-### ii. Nurse - State
+### ii. Nurse
 
 ![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_2/state_diagrams/stateNurse.png)
 
 **Textual Description:** This diagram shows the process for the nurse navigating through the Virtual ER system; The nurse starts as idle, logs in, views patient queue, and handles the patient. 
 
-### iii. Doctor - State
+### iii. Doctor
 
 ![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_2/state_diagrams/DoctorPageStates.png)
 
 **Textual Description:** This state diagram represents the various states and transitions within a doctor’s dashboard interface, known within our program as the healthcare professional dashboard since it is combined with the ER Staff and Nurse roles as well. It highlights user actions such as removing patients from the patient queue, viewing patient information, and logging out. These actions are represented by arrows that lead to different program states based on the actions that the users perform. Since the healthcare professional page is used mainly to view the patient queue and view patient information, there are not too many states. Every unique process begins from the doctor’s dashboard and then follows a series of choices that can be followed out by the user which lead to different states of the program. Every action from the main dashboard leads to various popups for the user based on their actions.
 
-### iv. ER Staff - State
+### iv. ER Staff
 
 ![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_2/MenoaDiagrams/ERStaff_StateImage.png)
 
@@ -163,3 +163,11 @@ The Login page can authenticate with the AuthHandler, which can read from the Cr
 - Built the Login page for our web app
 - Patient state and sequence diagram + textual descriptions
 - Component diagram + textual description
+
+### Matt
+- Class Diagram and textual description
+- App Admin Sequence Diagram and textual description
+- App Admin State Model and textual description
+- ER Diagram and textual description
+- Research and implementation of SHAD CN Component Library
+- Developed Admin Dashboard on Next.JS App demoed during the Lab session
