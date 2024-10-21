@@ -48,7 +48,7 @@ Included as a separate page, "Incremental Construction"
 
 **Textual Description:** This diagram shows how the nurse actor interacts with the system. The nurse accesses their dashboard where they can view patient information, assess the patients condition, determine communication method for patient (not critical, emergency, or escalate).
 
-### iii. Doctor - Sequence
+### iii. Doctor - View patient information sequence
 
 ![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_2/sequence_diagrams/Doctor%20Sequence%20Diagram%20-%20View%20Current%20Patient.png)
 
@@ -87,7 +87,7 @@ Included as a separate page, "Incremental Construction"
 
 **Textual Description:** This diagram shows the process for the nurse navigating through the Virtual ER system; The nurse starts as idle, logs in, views patient queue, and handles the patient. 
 
-### iii. Doctor
+### iii. Doctor Dashboard State Diagram
 
 ![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_2/state_diagrams/DoctorPageStates.png)
 
