@@ -6,7 +6,7 @@ Included as a separate page, "Incremental Construction"
 
 ![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_2/MattDiagrams/virtualER_ClassDiagram.png)
 
-Textual Description for Class Model
+**Textual Description:** This Class Diagram outlines the class structure for our system. It outlines how various user types inherit from the base user class, how our ER and ER_Request Queue relate, and how the questionnaire survey gets tracked. During implementation, these classes will mostly all map to entities in the database where the attributes will be stored, and the class methods will be implemented through various buttons and features the corresponding user uses. 
 
 ## 3. Collaboration Models
 
@@ -40,7 +40,7 @@ Textual Description for Class Model
 
 ![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_2/MattDiagrams/admin_sequence.png)
 
-Textual Description for Sequence Models
+**Textual Description:** This diagram shows the sequence the App Admin follows when adding a new ER to the system. They start with opening the "add ER" popup where they add all the necessary data to the form. Then they click save and the data gets added as a new ER entity to the database. If this fails, an error notification is sent to the Add ER popup, and if it succeeds, the popup is closed and the user is sent back to their admin dashboard.
 
 ### ii. Nurse - Sequence
 
@@ -75,11 +75,11 @@ Textual Description for Sequence Models
 
 ## 6. State Models
 
-### i. App Admin - Admin Dashboard State
+### i. App Admin
 
 ![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_2/MattDiagrams/admin_state.png)
 
-Textual Description for State Models
+**Textual Description:** This diagram describes the admin dashboard state and the various state changes that may occur from it. These include opening a particular user or ER view, as well as adding a new ER or User. The states displayed include a confirmation window that opens for removing ERs or users to ensure accidents that could put users at risk don't occur.
 
 ### ii. Nurse - State
 
@@ -120,13 +120,13 @@ It starts from the login screen and it includes the login, register, logout, and
 
 ![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_2/MattDiagrams/Database%20ER%20diagram%20(crow's%20foot).png)
 
-Textual Description for Entity Relationship Model
+**Textual Description:** This ER Diagram shows how the data in our system is stored and how various models relate to each other. Each entity shows its primary key indicated with a "PK" and attributes that have foreign key associations are indicated by a "FK". Each entity has various relationships to one another which are displayed in crow's foot notation between entities' foreign and primary keys. Each relationship is also briefly described in the diagram of how each entity relates to on another (i.e App Admin "IS A" User or Patient "HAS A" ER Request)
 
 ## 9. Component Diagram
 
 ![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_2/component_diagram/plantuml.png)
 
-This diagram shows the components of the GUI, Server, and Databases, and how they interact with each other.\
+**Textual Description:** This diagram shows the components of the GUI, Server, and Databases, and how they interact with each other.\
 The three user dashboards can send requests to the RequestHandler, which delegates tasks to the two Controllers. These can update and lookup data directly to and from their respective databases.\
 The Login page can authenticate with the AuthHandler, which can read from the Credentials database.
 
