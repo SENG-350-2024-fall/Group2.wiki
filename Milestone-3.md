@@ -12,6 +12,13 @@ This can be found at [Design Patterns](https://github.com/SENG-350-2024-fall/Gro
 
 ## 4. Updated Diagrams and System Description
 
+### Sequence diagrams
+For this milestone we have decided to rework our sequence diagrams in order to better fit our changed requirements and actual implementation of the application. For the most part, there were minimal changes made, but we have added exceptions for the necessary handling that was done either to meet the availability architectural tactic and changed certain workflows where needed.
+#### Doctor - View Patient Information
+The doctor sequence diagram relates to viewing the patient information of the next patient in the queue. This is a workflow that was implemented in this milestone, and while implementing it, we found that there were a number of alternate work flows created. In particular, whenever reading or writing to a database, and populating the UI components there was a need for added exception detection and handling. This was done in part with the design patterns and availability tactics, but needed to be reworked in this diagram as well. We have added alternate flows for the three exception detections that were added in our code for authentication failure, query failure, and saving data failure.
+
+![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_3/sequence_diagrams/Updated%20Sequence%20Diagram%20-%20Doctor.png)
+
 ## 5. Contributions
 
 ### Sam
