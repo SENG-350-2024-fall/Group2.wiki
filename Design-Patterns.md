@@ -18,4 +18,22 @@ Figure 3 - Receptionist View With Add Patient Form <br>
 
 ![image](https://github.com/user-attachments/assets/cba9c84d-c045-4074-b7d8-c6a69c39e4df) <br>
 
-Figure 4 - Doctor View With No Add Patient Form <br>
+Figure 4 - Doctor View With No Add Patient Form <be>
+
+# 2. Adapter Pattern
+## Description
+The adapter pattern is a structural design pattern that serves as a bridge to connect two interfaces. This pattern contains 4 main components:
+- **Client:** The code that interacts with objects defined by the target interface
+- **Adapter:** The “middle-man” or “bridge” that aligns the data between the client and the adaptee.
+- **Adaptee:** The class or data structure with the incompatible interface that the adapter needs to adjust to match the client.
+- **Target Interface:** The interface the client requires to which the adapter must convert the data to or from.
+The adapter pattern not only improves the communication between the client and the adaptee but also increases the readability and maintainability of the code. It does this by keeping the code loosely coupled so that if changes need to be made on the client or adaptee, only one side needs to be changed rather than a whole overhaul of the code.
+## Design and Implementation
+In our implementation, the adapter design pattern is used in the communication between the clientside forms and the serverside database which stores the data. Shown below are the 4 main components of the adapter pattern and where they are implemented in our code.
+- **Client:** The frontend forms filled out by our users such as the “add ER” form on the admin panel.
+- **Adapter:** The API framework provided by nextjs which lets us make REST calls from our client, handle the data to adapt to our database, and then make another request to the server to store this data.
+- **Adaptee:** The singleton JSON database we’ve implemented.
+- **Target Interface:** The interface we’ve defined in `interfaces/index.js` which the client requires.
+
+Setting up this pattern reduced the chance of bugs in our data flow as we can ensure the data is of the correct type and matches with the interface at various steps in the process. It has also made our system much more scalable if we need to pivot to a cloud database in the future, we wouldn’t need to chance any of the clientside code, only the adapter, saving us time and resources.
+
