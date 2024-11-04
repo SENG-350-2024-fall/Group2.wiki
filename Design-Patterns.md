@@ -37,8 +37,8 @@ In our implementation, the adapter design pattern is used in the communication b
 
 Setting up this pattern reduced the chance of bugs in our data flow as we can ensure the data is of the correct type and matches with the interface at various steps in the process. It has also made our system much more scalable if we need to pivot to a cloud database in the future, we wouldn’t need to chance any of the clientside code, only the adapter, saving us time and resources.
 
-`![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_3/Matt%20Code/Interfaces.png)`
+![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_3/Matt%20Code/Interfaces.png) <br>
 Figure 2.1 - Target Interfaces for various data models <br>
 
-![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_3/Matt%20Code/PostER.png)
+![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_3/Matt%20Code/PostER.png) <br>
 Figure 2.2 - Adapter that receives a PostObject of the Target Interface from the client and then adapts it to send to the database <br>
