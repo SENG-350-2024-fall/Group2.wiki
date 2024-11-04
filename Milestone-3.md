@@ -27,3 +27,11 @@ The doctor sequence diagram relates to viewing the patient information of the ne
 - Availability Tactic - Exception Detection when reading from the database
 - Added ability to add users from the healthcare professional page
 - Added functionality for the view current patient button
+
+### Sam
+- Implemented the adapter pattern for the data flow between the client forms and database
+- Updated the Class diagram to include changes and updates to the users
+- Wrote the Wiki Description and Implementation for the Ping Avalibility Tactic
+- Wrote the Wiki Description and Implementation for the Adapter Design Pattern
+- Added the database and API to our application, letting users store and retrieve data
+- Added the ability for the admin to add new users and ERs to the system
