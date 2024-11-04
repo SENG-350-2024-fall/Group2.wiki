@@ -16,7 +16,7 @@ Figure 1 - Exception Detection Code
 ## Testing
 In order to test our exception detection, we came up with some test cases that involved manipulating different patient data in our database, shutting the database off while the program is running, and recording the results. Adding this detection allowed our application to gracefully handle unexpected inputs and fetch errors, making for a better user experience, better uptime, and better data integrity. While not obviously related, in our application, data integrity and validation are in fact directly related to the system availability. Our system is not available if it crashes when faulty data is passed in or a fetch request fails, and if it is to prevent meaningless data, then it is not available either. Through manual data validation testing, we found that when our system detects these kinds of errors, the old data is kept on display, which seems like a good alternative until the problem can be investigated or the next fetch request can go through. This allows for full operational continuity which is vital in keeping our system available. The way these blocks are implemented also mean that the code can be easily modified while providing comprehensive exception detection when reading data. As we add more reading and writing to the database, we will continue to implement this kind of error detection to ensure that our system meets the availability quality attribute.
 
-#2. Ping
+# 2. Ping
 ## Tactic Criteria
 There are 3 main criteria we chose to evaluate whether pinging our database was implemented correctly.
 - Utilizing the ping (Are we pinging the server at strategic areas of the code?)
