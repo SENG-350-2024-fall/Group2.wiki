@@ -51,6 +51,7 @@ For exception prevention to be implemented into our application we make sure tha
 - User input is valid
 - The data types are appropriate based on the input field
 - The user receives friendly helpful feedback given incorrect inputs
+
 These were the baseline for exception prevention involving user input. 
 
 ## Design and Implementation
