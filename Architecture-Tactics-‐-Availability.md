@@ -57,8 +57,12 @@ These were the baseline for exception prevention involving user input.
 
 We implemented this design pattern in multiple sections of our application, for succinctness I will show how exception prevention is implemented for our login-form.
 
-zod library to ensure valid email and password input:
+Code showing use of the zod library to ensure valid email and password input:
 
-code handling user level feedback:
+![image](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_3/ErrorPreventionImages/ZodCorrectInputChecking.png) <br>
+
+The code handling user level feedback:
+
+![image](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_3/ErrorPreventionImages/InvalidInputUserMessage.png) <br>
 
 ## Testing
