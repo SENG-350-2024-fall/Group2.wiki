@@ -66,3 +66,5 @@ The code handling user level feedback:
 ![image](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_3/ErrorPreventionImages/InvalidInputUserMessage.png) <br>
 
 ## Testing
+
+To test the robustness of the login-form we utilized boundary testing on the password and email fields. This involved using password lengths less than 8, removing the required characters from the email field, attempting to login with no email/password, and attempting to login with very long strings. We also tested to make sure that the invalid input messages worked correctly and provided friendly and helpful input to the user. Finally, we ensured that the user was taken to the appropriate page after successfully logging in. 
