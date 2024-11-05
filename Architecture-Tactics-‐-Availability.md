@@ -28,3 +28,19 @@ To implement the ping, we added an API route `/api/ping` which then makes a requ
 
 ## Testing
 To test the implementation of our ping, we ran our clientside application without booting up the server which communicates with our database to test whether we would receive a 200 response from our ping. 
+
+# 3. Heartbeat
+## Tactic Criteria
+We selected three main criteria to evaluate the correct implementation of the heartbeat mechanism:
+Utilization of Heartbeat: Are we running the heartbeat check in strategic areas of the application to monitor availability effectively?
+Accurate Status Reporting: Does the heartbeat accurately reflect the online status of the server?
+Timeliness of Response: Is the heartbeat interval (currently set to 5 seconds) sufficient to provide timely status updates?
+
+## Design and Implementation
+To implement the heartbeat, we used JavaScript’s setInterval function, which pings the server every 5 seconds to log the server’s availability status to the console. The component includes logic to clear the heartbeat upon window unload, ensuring efficient resource use. By adding the heartbeat function within our header component, we ensure that availability is checked continuously while the application is active.
+
+## Testing
+To verify the heartbeat's functionality, we conducted the following tests:
+Simulated Downtime: We ran the application without the server online to test if the heartbeat accurately detects and logs an offline status.
+Response Timing: We monitored the intervals to confirm that the heartbeat executes every 5 seconds without delay.
+Recovery Check: After re-establishing server connectivity, we verified that the heartbeat resumes normal operation, indicating online status in the console promptly.
