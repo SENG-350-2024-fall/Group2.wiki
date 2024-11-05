@@ -35,3 +35,10 @@ The doctor sequence diagram relates to viewing the patient information of the ne
 - Wrote the Wiki Description and Implementation for the Adapter Design Pattern
 - Added the database and API to our application, letting users store and retrieve data
 - Added the ability for the admin to add new users and ERs to the system
+
+### Menoa
+- Implemented the universal questionaire component in ui/components
+- Integrated the questionaire into the patientpage
+- Implemented a heartbeat within the header component that pings the webiste, ensuring its active
+- Removed hard coded portions of the patientpage
+- Implemeted an iterator method in the patientpage that displays the ER's
