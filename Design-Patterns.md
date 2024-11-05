@@ -54,3 +54,14 @@ The goal of the singleton design pattern is to make sure there is a single insta
 Some benefits of the singleton pattern include; making sure the database has one consistent instance, and it helps to prevent a ton of instances of the database being generated, which helps save memory. 
 ## Design and Implementation
 The following figures show the code for the singleton pattern and them pinging the database and simulating it's heartbeat:
+![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_3/Brandon%20Code/Ping.png) <br>
+Figure 3.1 -  Code to ping the database
+
+![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_3/Brandon%20Code/Heartbeat.png) <br>
+Figure 3.2 -  Code to simulate the heartbeat
+
+![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_3/Brandon%20Code/Singleton.png) <br>
+Figure 3.3 -  Driver for ping and heartbeat
+
+![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_3/Brandon%20Code/test.png) <br>
+Figure 3.4 -  Showing the database being pinged, and it's heartbeat being simulated
