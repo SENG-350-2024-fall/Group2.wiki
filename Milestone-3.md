@@ -42,3 +42,10 @@ The doctor sequence diagram relates to viewing the patient information of the ne
 - Implemented a heartbeat within the header component that pings the webiste, ensuring its active
 - Removed hard coded portions of the patientpage
 - Implemeted an iterator method in the patientpage that displays the ER's
+
+### Brandon
+- Implemented the ping database feature.
+- Implemented the database heartbeat feature.
+- Created file to simultaneously test and simulate the ping and heartbeat.
+- Implemented the singleton design pattern in code and on the wiki.
+- Created the wiki page for the exception prevention architectural tactic.
