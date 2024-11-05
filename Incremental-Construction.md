@@ -25,14 +25,14 @@ As of Milestone 2, we are making very strong progress and are on schedule if not
 - Add/View/Edit/Remove ER Functionality
 - Add/View/Edit/Remove User Functionality (complete)
 - Send critical care notification button
-- Unique permissions for each user type
+- Unique permissions for each user type (complete)
 - View current patient (complete)
 - View Patient Queue (complete)
 
 ## Milestone 3 Achieved
 - Add/View/Edit/Remove User Functionality
 - View current patient
-To be added at the end of milestone
+- Unique permissions for each user type
 
 One thing that will continue to be worked on in the next milestone is adding users to the database with a post request. As of now, users can be added to the UI by receptionists, but they are not actually added to the JSON database file.
 
