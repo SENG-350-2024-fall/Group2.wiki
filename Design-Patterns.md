@@ -47,9 +47,9 @@ Figure 2.2 - Adapter that receives a PostObject of the Target Interface from the
 # 3. Singleton Pattern
 ## Description
 The goal of the singleton design pattern is to make sure there is a single instance, and that it is able to be accessed easily in the application. In the project the singleton is done using three files:
--- **Ping:** The ping file pings the database to ensure that it is accessible, and to make sure it has one instance.
--- **Heartbeat:** The heartbeat file uses the ping feature to repeatedly ping the database to simulate a heartbeat.
--- **Singleton (main):** The singleton file uses the ping and heartbeat files to check the database.
+- **Ping:** The ping file pings the database to ensure that it is accessible, and to make sure it has one instance.
+- **Heartbeat:** The heartbeat file uses the ping feature to repeatedly ping the database to simulate a heartbeat.
+- **Singleton (main):** The singleton file uses the ping and heartbeat files to check the database.
 Some benefits of the singleton pattern include; making sure the database has one consistent instance, and it helps to prevent a ton of instances of the database being generated, which helps save memory. 
 ## Design and Implementation
 The following figures show the code for the singleton pattern and them pinging the database and simulating it's heartbeat:
