@@ -66,3 +66,27 @@ Figure 3.3 -  Driver for ping and heartbeat
 
 ![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_3/Brandon%20Code/test.png) <br>
 Figure 3.4 -  Showing the database being pinged, and it's heartbeat being simulated
+
+# 4. Iterator Pattern
+
+## Description
+The Iterator Pattern is a design pattern that provides a way to access elements of a collection sequentially without exposing the underlying representation of the collection. This pattern allows for traversing a data structure (like arrays, lists, trees, etc.) without the need for the client code to understand the details of the structure itself.
+
+The key components of the Iterator Pattern are:
+
+Iterator: An interface that defines methods for iterating over a collection. It usually includes methods for checking if more elements are available and for retrieving the next element.
+
+Concrete Iterator: A class that implements the iterator interface and maintains the current position in the traversal of the collection.
+
+Aggregate: An interface that defines a method for creating an iterator object.
+
+Concrete Aggregate: A class that implements the aggregate interface and returns an instance of the concrete iterator.
+
+The main advantage of the Iterator Pattern is that it decouples the iteration logic from the collection structure, promoting flexibility and allowing multiple ways to traverse a collection without changing its implementation.
+
+## Design and Implementation
+
+![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_3/MenoaCode/Iterator%20Mapping.png)
+![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_3/MenoaCode/Initial%20Iterator%20Setup.png)
+
+In the PatientPage component, the Iterator Pattern is implemented to manage the iteration over a collection of emergency room (ER) objects fetched from an API. The component defines an interface, ER, which specifies the properties of each ER object, such as name, waitTime and condition. A generator function named ERIterator serves as the Concrete Iterator, allowing for sequential access to the ER objects within the ERs array. After the component fetches the ER data and populates the state, an instance of the iterator is created. The Array.from() method is then used to convert the iterator into an array, enabling straightforward rendering of the ER objects in the UI. This implementation effectively decouples the iteration logic from the underlying data structure, promoting flexibility and clarity within the code. The use of the Iterator Pattern simplifies the traversal of ER objects, making the component easier to maintain and adapt in the future.
