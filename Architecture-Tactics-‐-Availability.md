@@ -44,3 +44,6 @@ To verify the heartbeat's functionality, we conducted the following tests:
 Simulated Downtime: We ran the application without the server online to test if the heartbeat accurately detects and logs an offline status.
 Response Timing: We monitored the intervals to confirm that the heartbeat executes every 5 seconds without delay.
 Recovery Check: After re-establishing server connectivity, we verified that the heartbeat resumes normal operation, indicating online status in the console promptly.
+
+# 4. Exception Prevention
+## Tactic Criteria
