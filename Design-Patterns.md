@@ -90,3 +90,65 @@ The main advantage of the Iterator Pattern is that it decouples the iteration lo
 ![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_3/MenoaCode/Initial%20Iterator%20Setup.png)
 
 In the PatientPage component, the Iterator Pattern is implemented to manage the iteration over a collection of emergency room (ER) objects fetched from an API. The component defines an interface, ER, which specifies the properties of each ER object, such as name, waitTime and condition. A generator function named ERIterator serves as the Concrete Iterator, allowing for sequential access to the ER objects within the ERs array. After the component fetches the ER data and populates the state, an instance of the iterator is created. The Array.from() method is then used to convert the iterator into an array, enabling straightforward rendering of the ER objects in the UI. This implementation effectively decouples the iteration logic from the underlying data structure, promoting flexibility and clarity within the code. The use of the Iterator Pattern simplifies the traversal of ER objects, making the component easier to maintain and adapt in the future.
+
+# 5. Observer Pattern
+
+## Description
+The Observer pattern is a behavioural design pattern that aims to allow an entity to broadcast messages to other entities that have subscribed to the broadcast in a way that makes it easy for an entity to subscribe or unsubscribe.
+
+The key components of the Observer pattern are:
+- the Publisher, which send messages to the Subscribers
+- the Subscribers, which listen for the Publisher and do something when they receive a message
+
+We saw that this pattern would be a good fit for updating other healthcare professionals when one healthcare professional updates the queue.
+
+## Design and Implementation
+To implement the Observer pattern, we have decided to use Websockets to communicate between the client, the server, and many other clients. When one client updates the patient data, they send a `patient-change` message to the server, which then broadcasts the `update-patients` message to the other clients. Then these clients re-fetch the patient data. This happens without having to refresh the page. Clients can subscribe to this message just by listening for the `update-patents` message and defining some response to it, so this is an example of the Observer pattern.
+
+Socket setup on client
+```
+useEffect(() => {
+        const socketInitializer = async () => {
+            await fetch('/api/socket');
+            socket = io();
+
+            socket.on('connect', () => {
+                console.log('connected')
+            })
+
+            socket.on('update-patients', updatePatients => {
+                setPostingData(true);
+                setPostingData(false); // trigger a re-fetch
+            })
+        }
+
+        socketInitializer()
+    }, []);
+```
+
+Notify other clients when a change is made
+```
+socket.emit('patient-change', updatedPatients);
+```
+
+Server-side support
+```
+import { Server } from "socket.io";
+
+export default function handler(req, res) {
+    if (res.socket?.server.io) {
+        console.log('Socket is already running')
+    } else {
+        console.log('Socket is initializing')
+        const io = new Server(res.socket.server)
+        res.socket.server.io = io
+
+        io.on('connection', socket => {
+            socket.on('patient-change', updatedPatients => {
+              socket.broadcast.emit('update-patients', updatedPatients)
+            })
+          })
+    }
+    res.end()
+}
+```
