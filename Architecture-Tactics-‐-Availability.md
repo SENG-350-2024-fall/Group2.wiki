@@ -68,4 +68,15 @@ The code handling user level feedback:
 
 ## Testing
 
-To test the robustness of the login-form we utilized boundary testing on the password and email fields. This involved using password lengths less than 8, removing the required characters from the email field, attempting to login with no email/password, and attempting to login with very long strings. We also tested to make sure that the invalid input messages worked correctly and provided friendly and helpful input to the user. Finally, we ensured that the user was taken to the appropriate page after successfully logging in. 
+To test the robustness of the login-form we utilized boundary testing on the password and email fields. This involved using password lengths less than 8, removing the required characters from the email field, attempting to login with no email/password, and attempting to login with very long strings. We also tested to make sure that the invalid input messages worked correctly and provided friendly and helpful input to the user. Finally, we ensured that the user was taken to the appropriate page after successfully logging in.
+
+# 5. Redundant Spare (Backup Database)
+
+## Tactic Criteria
+The criteria for this tactic was for admins to be able to backup the database and replace the current database with the backup.
+
+## Design and Implementation
+Since we used a simple JSON database, backing up and restoring the database is as easy as copying and replacing the database file. We used the FS NPM package to do this.
+
+## Testing
+To test that the backup and restore functioned correctly, we tested the backup function, then deleted the original database, then tested the restore function. We also tried making changes to the original database instead of deleting it before restoring it.
