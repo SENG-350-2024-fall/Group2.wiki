@@ -39,7 +39,7 @@ The doctor sequence diagram relates to viewing the patient information of the ne
 ### Menoa
 - Implemented the universal questionaire component in ui/components
 - Integrated the questionaire into the patientpage
-- Implemented a heartbeat within the header component that pings the webiste, ensuring its active
+- Implemented a heartbeat within the header component that pings the website, ensuring its active
 - Removed hard coded portions of the patientpage
 - Implemeted an iterator method in the patientpage that displays the ER's
 
@@ -49,3 +49,10 @@ The doctor sequence diagram relates to viewing the patient information of the ne
 - Created file to simultaneously test and simulate the ping and heartbeat.
 - Implemented the singleton design pattern in code and on the wiki.
 - Created the wiki page for the exception prevention architectural tactic.
+
+### Rafael
+- Implemented authentication and role-based access control
+- Wrote the Wiki Description and Implementation for the Redundant Backup Availability Tactic
+- Wrote the Wiki Description and Implementation for the Observer Design Pattern
+- Converted Page API routes to App API routes
+- Extracted client components from pages to make them Server Components that can have asynchronous logic
