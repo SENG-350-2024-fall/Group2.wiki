@@ -47,3 +47,7 @@ Recovery Check: After re-establishing server connectivity, we verified that the 
 
 # 4. Exception Prevention
 ## Tactic Criteria
+
+## Design and Implementation
+
+## Testing
