@@ -20,28 +20,32 @@ This section is meant to outline our three major design and construction sprints
 As of Milestone 2, we are making very strong progress and are on schedule if not slightly ahead. Our plan for Milestone 2 was to implement only the UI aspects of each page, but we have added some more basic functionality than that as well, including some of our buttons doing their intended functions. We have also started work on some Milestone 3 goals, including viewing the patient queue as a healthcare professional. For example, our header component has a logout button that redirects the user to the login page. Our code has been demonstrated in the lab already.
 
 ## Milestone 3 Goals
-- Register
-- Questionnaire
-- Add/View/Edit/Remove ER Functionality
+- Questionnaire (complete)
+- Add/View/Edit/Remove ER Functionality (complete)
 - Add/View/Edit/Remove User Functionality (complete)
-- Send critical care notification button
+- Send critical care notification button (not feasible)
 - Unique permissions for each user type (complete)
 - View current patient (complete)
 - View Patient Queue (complete)
 
 ## Milestone 3 Achieved
-- Add/View/Edit/Remove User Functionality
-- View current patient
+- Questionnaire
+- Add/View/Edit ER Functionality
+- Add/View/Edit User Functionality
+- View current patient info
 - Unique permissions for each user type
+- Remove from triage
 
 One thing that will continue to be worked on in the next milestone is adding users to the database with a post request. As of now, users can be added to the UI by receptionists, but they are not actually added to the JSON database file.
 
 ## Milestone 4 Goals
-- View patient info
+- Remove ER Functionality
+- Remove User Functionality
 - View questionnaire results
 - Manage patients in triage
+- Register new patient
 - Add to triage
-- Remove from triage
+- Remove from triage (complete)
 - Update ER wait times
 
 ## Milestone 4 Achieved
