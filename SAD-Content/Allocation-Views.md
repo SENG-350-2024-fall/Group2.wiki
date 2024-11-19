@@ -1,6 +1,6 @@
 ## 1. Deployement View
 
-![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_4/SAD-Diagrams/DeployementView.png)
+![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_4/SAD-Diagrams/DeploymentView.png)
 
 # Key Stages in the Deployment Process
 
