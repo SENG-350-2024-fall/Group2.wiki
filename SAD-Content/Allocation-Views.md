@@ -2,7 +2,7 @@
 
 ![](https://github.com/SENG-350-2024-fall/Group2/blob/main/milestone_4/SAD-Diagrams/DeploymentView.png)
 
-# Key Stages in the Deployment Process
+## 2. Key Stages in the Deployment Process
 
 1. **Develop Next.js App**
    - The developer begins by building the Next.js application on their local machine. This involves writing code for various pages, components, and integrating features such as UI components, authentication, database handling, etc.
