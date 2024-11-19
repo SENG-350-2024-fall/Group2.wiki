@@ -1,34 +1,38 @@
-Virtual ER  return
-Seng350 - Group 2  return
-Software Architecture Document (SAD)  return
-Content Owners: Menoa, Sam, Rafael, Brandon, Matt  return
+# Virtual ER
+Seng350 - Group 2<br>
+Software Architecture Document (SAD)<br>
+Content Owners: Menoa, Sam, Rafael, Brandon, Matt<br><br>
 
 
 1. [Documentation Roadmap and Overview](https://github.com/SENG-350-2024-fall/Group2/wiki/SAD-Content/Documentation-RO.md)
 
+
 2. [Architecture Background](https://github.com/SENG-350-2024-fall/Group2/wiki/SAD-Content/Architecture-Background.md)
+
 
 3. Views
 
-    [Module Views](https://github.com/SENG-350-2024-fall/Group2/wiki/SAD-Content/Module-Views.md).
-        a. Top Level Module Uses View
-        b. OPC Module Decomposition View
-        c. OPC Module Uses View
-        d. OpcPurchaseOrderService Interface Documentation
-        e. OpcOrderTrackingService Interface Documentation
-        f. workflowmanager Module Uses View
-        g. Data Model  
-    [C&C Views](https://github.com/SENG-350-2024-fall/Group2/wiki/SAD-Content/C&C-Views.md).
-        a. Top Level SOA View
-        b. Consumer Website Multi-tier View
-        c. OPC C&C View
-    [Allocation Views](https://github.com/SENG-350-2024-fall/Group2/wiki/SAD-Content/Allocation-Views.md).
-        a. Deployment View
-        b. Install View
-        c. Implementation View
+    [Module Views](https://github.com/SENG-350-2024-fall/Group2/wiki/SAD-Content/Module-Views.md).<br>
+        a. Top Level Module Uses View<br>
+        b. OPC Module Decomposition View<br>
+        c. OPC Module Uses View<br>
+        d. OpcPurchaseOrderService Interface Documentation<br>
+        e. OpcOrderTrackingService Interface Documentation<br>
+        f. workflowmanager Module Uses View<br>
+        g. Data Model  <br><br>
+    [C&C Views](https://github.com/SENG-350-2024-fall/Group2/wiki/SAD-Content/C&C-Views.md).<br>
+        a. Top Level SOA View<br>
+        b. Consumer Website Multi-tier View<br>
+        c. OPC C&C View<br><br>
+    [Allocation Views](https://github.com/SENG-350-2024-fall/Group2/wiki/SAD-Content/Allocation-Views.md).<br>
+        a. Deployment View<br>
+        b. Install View<br>
+        c. Implementation View<br><br>
 
 4. [Mapping Between Views](https://github.com/SENG-350-2024-fall/Group2/wiki/SAD-Content/Mapping-BV.md)
 
+
 5. [Referenced Materials](https://github.com/SENG-350-2024-fall/Group2/wiki/SAD-Content/Referenced-Materials.md)
+
 
 6. [Glossary and Acronyms](https://github.com/SENG-350-2024-fall/Group2/wiki/SAD-Content/Glossary-Acronyms.md)
