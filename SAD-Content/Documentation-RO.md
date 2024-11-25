@@ -23,3 +23,26 @@ The Referenced Materials section lists additional resources, such as technical d
 Finally, the Glossary and Acronym section defines technical terms and abbreviations to ensure accessibility for all stakeholders, regardless of their technical expertise. This section is particularly helpful for readers unfamiliar with domain-specific terminology.
 
 By organizing the SAD into these sections, the document ensures that all relevant information is easily accessible and comprehensible, supporting both quick navigation and in-depth exploration.
+
+
+## How a View Is Documented
+
+### Primary Presentation
+The primary presentation of a view is typically graphical and serves as the foundational element for understanding the architecture. It should clearly convey the elements and their relationships within the view. Each diagram should include a key to explain the notation used and ensure clarity for the audience. The focus of the primary presentation is to prioritize the most critical information about the view, such as core interactions or structural hierarchy. External elements outside the scope of the view should be explicitly identified and, if necessary, supplemented by a context diagram for additional clarity.
+
+### Element Catalog
+The element catalog provides detailed explanations of each element represented in the primary presentation. This is generally structured as a table, listing the element names alongside their textual descriptions. The catalog may also include documentation on the interfaces, behaviors, and specific properties of each element, helping stakeholders understand their roles and interactions within the architecture. 
+
+### Variability Guide
+This section identifies areas of flexibility or configurability within the system. For example:
+- The number of instances in a resource pool.
+- Support for plug-ins or add-ons to extend functionality.
+- Compatibility with different operating systems, database servers, or runtime environments.
+If the view serves as a reference architecture, this section also provides guidelines for instantiating it, ensuring that future modifications or configurations align with the overall system design.
+
+### Other Information
+Other relevant details include:
+- **Design Rationale**: Explanations for significant architectural decisions and the trade-offs considered, including alternatives that were evaluated but rejected.
+- **Analysis Results**: Outcomes from testing, prototyping, or experiments that validate the architecture's feasibility and alignment with the system requirements.
+- **Context Diagram**: Supplemental diagrams to illustrate how the system interacts with external entities or systems.
+- **Parent View**: If the view refines or extends another view, this section specifies the parent view to establish a hierarchical relationship.
