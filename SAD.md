@@ -12,11 +12,11 @@ Content Owners: Menoa, Sam, Rafael, Brandon, Matt<br><br>
 
 3. Views
 
-    [Module Views](https://github.com/SENG-350-2024-fall/Group2/wiki/Module-Views).<br>
+    [Module Views](https://github.com/SENG-350-2024-fall/Group2/wiki/Module-Views)<br>
         
-    [C&C Views](https://github.com/SENG-350-2024-fall/Group2/wiki/C&C-Views).<br>
+    [C&C Views](https://github.com/SENG-350-2024-fall/Group2/wiki/C&C-Views)<br>
         
-    [Allocation Views](https://github.com/SENG-350-2024-fall/Group2/wiki/Allocation-Views).<br>
+    [Allocation Views](https://github.com/SENG-350-2024-fall/Group2/wiki/Allocation-Views)<br>
 
 4. [Mapping Between Views](https://github.com/SENG-350-2024-fall/Group2/wiki/Mapping-BV)
 
