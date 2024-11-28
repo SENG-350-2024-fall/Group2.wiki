@@ -36,17 +36,35 @@ As of Milestone 2, we are making very strong progress and are on schedule if not
 - Unique permissions for each user type
 - Remove from triage
 
-One thing that will continue to be worked on in the next milestone is adding users to the database with a post request. As of now, users can be added to the UI by receptionists, but they are not actually added to the JSON database file.
+Adding users to the database with a post request will continue to be worked on in the next milestone. As of now, receptionists can add users to the UI, but they are not actually added to the JSON database file.
 
 ## Milestone 4 Goals
+
+Admin Features:
 - Remove ER Functionality
 - Remove User Functionality
-- View questionnaire results
-- Manage patients in triage
-- Register new patient
-- Add to triage
+
+HCP Features:
+- View questionnaire results (Complete)
+- Manage patients in triage (Complete)
+- Add to triage (Complete)
 - Remove from triage (complete)
-- Update ER wait times
+
+Other:
+- Register patient account (Complete)
+- Update ER wait times (Complete)
 
 ## Milestone 4 Achieved
-To be added at the end of milestone
+
+Admin Features:
+
+HCP Features:
+- View questionnaire results (now ER Requests)
+- Manage patients in triage (Update SOI of patients in queue)
+- Add to triage (triage ER Request)
+- Remove from triage
+- Add new ER Request
+
+Other:
+- Register new patient
+- Update ER wait times (automatic, based on queue)
