@@ -68,3 +68,5 @@ HCP Features:
 Other:
 - Register new patient
 - Update ER wait times (automatic, based on queue)
+
+The database now records all CRUD operations.
