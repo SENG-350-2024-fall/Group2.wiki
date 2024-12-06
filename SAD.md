@@ -18,11 +18,6 @@ Content Owners: Menoa, Sam, Rafael, Brandon, Matt<br><br>
         
     [Allocation Views](https://github.com/SENG-350-2024-fall/Group2/wiki/Allocation-Views)<br>
 
-    [Runtime Views](https://github.com/SENG-350-2024-fall/Group2/wiki/Runtime-Views.md)<br>
-
-
-4. [Data Model](https://github.com/SENG-350-2024-fall/Group2/wiki/Data-Model)
-
 
 4. [Mapping Between Views](https://github.com/SENG-350-2024-fall/Group2/wiki/Mapping-BV)
 
