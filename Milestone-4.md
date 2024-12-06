@@ -19,3 +19,7 @@ See [Incremental Construction](https://github.com/SENG-350-2024-fall/Group2/wiki
 - Created view mapping section for the SAD
 - Created glossary and acronyms section for SAD
 - Reviewed old diagrams
+### Matt
+- Implemented the User display table and feature to add new users to the admin page
+- Implemented the ER display table on the admin page
+- Brainstormed and co-wrote the SAD review document
