@@ -15,6 +15,7 @@ See [Incremental Construction](https://github.com/SENG-350-2024-fall/Group2/wiki
 - Implemented sorting in patient queue and ER Requests
 - Added calculations for ER wait times based on patients and SOI in patient queue and database triggers
 - Co-created SAD review plan and performed reviews
+- Recorded brief video documenting work completed
 ### Brandon
 - Created view mapping section for the SAD
 - Created glossary and acronyms section for SAD
