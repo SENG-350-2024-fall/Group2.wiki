@@ -20,8 +20,6 @@ Content Owners: Menoa, Sam, Rafael, Brandon, Matt<br><br>
 
     [Runtime Views](https://github.com/SENG-350-2024-fall/Group2/wiki/Runtime-Views.md)<br>
 
-    [Deployment Views](https://github.com/SENG-350-2024-fall/Group2/wiki/Deployment-Views)<br>
-
 
 4. [Data Model](https://github.com/SENG-350-2024-fall/Group2/wiki/Data-Model)
 
