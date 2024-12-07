@@ -87,18 +87,18 @@ Details:
 | ----- | :---- |
 | 1 | Yes, the elements to be implemented are clear from the diagrams, and all additionally needed context is provided through additional details labeling diagrams in all three views. |
 | 2 | Without inspecting current code, I cannot tell exactly which units currently require development, however while each unit should have at least unit tests and there should be some overall integration testing, the primary focuses for integration testing should be log-in functionality, test user flows on the live website, and the API module. The primary focus for unit testing should be around the API and within each individual module. |
-| 3 |  |
+| 3 | N/A |
 | 4 | Mostly answered in (2) & (5), yes, they are very clear. |
 | 5 | All units will depend on internal APIs, external APIs, and especially the database. |
-| 6 |  |
-| 7 |  |
-| 8 |  |
+| 6 | N/A |
+| 7 | N/A |
+| 8 | N/A |
 | 9 | Interaction between different healthcare professionals is not particularly fleshed out, and could have issues or conflicts down the line if not planned for. |
-| 10 |  |
-| 11 |  |
+| 10 | N/A |
+| 11 | N/A |
 | 12 | All decisions made have clear, unambiguous answers, and have the rationale vs picking alternative choices available. |
 | 13 | N/A, unless time constraints or a deadline is missed. |
-| 14 |  |
+| 14 | N/A |
 | 15 | No business goals are clear yet. Some general goals are clear implicitly, however not explicitly written so no comment has been made. |
 | 16 |  |
 | 17 |  |
