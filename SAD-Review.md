@@ -54,6 +54,58 @@ Details:
 * Discourage stakeholders from sharing their opinions  
 * Tell stakeholders that not every question must be answered
 
-## Step 5: Perform review.   
+## Step 5: Perform review.
+
+### Team 7
+
+| Question | Answer |
+| ----- | :---- |
+| 1 | Yes |
+| 2 | Yes |
+| 3 | Probably, maybe not very accurately. |
+| 4 | Yes, with the C\&C view. |
+| 5 | Yeah |
+| 6 | Yes, because we know the dependencies. |
+| 7 | Yes, because we know basic components and dependendies. |
+| 8 | No, couldn't find |
+| 9 | No, couldn't find |
+| 10 | No, the page is a stub |
+| 11 | No, Architecture background is a stub |
+| 12 | Yes |
+| 13 | Yes, things in Allocation View that were undecided. |
+| 14 | No, missing architectural background |
+| 15 | No, section isn't done. |
+| 16 | No, the section isn't done. |
+| 17 | No |
+| 18 | Database Server, and Hosting platform may change |
+| 19 | No, Architectural background isn't done |
+| 20 | No, |
+| 21 | No, Architectural background isn't done |
+
+### Group 11
+| Question | Answer |
+| ----- | :---- |
+| 1 | Yes, the elements to be implemented are clear from the diagrams, and all additionally needed context is provided through additional details labeling diagrams in all three views. |
+| 2 | Without inspecting current code, I cannot tell exactly which units currently require development, however while each unit should have at least unit tests and there should be some overall integration testing, the primary focuses for integration testing should be log-in functionality, test user flows on the live website, and the API module. The primary focus for unit testing should be around the API and within each individual module. |
+| 3 |  |
+| 4 | Mostly answered in (2) & (5), yes, they are very clear. |
+| 5 | All units will depend on internal APIs, external APIs, and especially the database. |
+| 6 |  |
+| 7 |  |
+| 8 |  |
+| 9 | Interaction between different healthcare professionals is not particularly fleshed out, and could have issues or conflicts down the line if not planned for. |
+| 10 |  |
+| 11 |  |
+| 12 | All decisions made have clear, unambiguous answers, and have the rationale vs picking alternative choices available. |
+| 13 | N/A, unless time constraints or a deadline is missed. |
+| 14 |  |
+| 15 | No business goals are clear yet. Some general goals are clear implicitly, however not explicitly written so no comment has been made. |
+| 16 |  |
+| 17 |  |
+| 18 |  |
+| 19 |  |
+| 20 |  |
+| 21 |  |
+
 ## Step 6: Analyze and summarize results.
 
