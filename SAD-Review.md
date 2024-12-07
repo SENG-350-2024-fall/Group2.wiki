@@ -66,7 +66,7 @@ Details:
 | 4 | Yes, with the C\&C view. |
 | 5 | Yeah |
 | 6 | Yes, because we know the dependencies. |
-| 7 | Yes, because we know basic components and dependendies. |
+| 7 | Yes, because we know basic components and dependencies. |
 | 8 | No, couldn't find |
 | 9 | No, couldn't find |
 | 10 | No, the page is a stub |
@@ -85,7 +85,7 @@ Details:
 ### Group 11
 | Question | Answer |
 | ----- | :---- |
-| 1 | Yes, the elements to be implemented are clear from the diagrams, and all additionally needed context is provided through additional details labeling diagrams in all three views. |
+| 1 | Yes, the elements to be implemented are clear from the diagrams, and all additionally needed context is provided through additional details labelling diagrams in all three views. |
 | 2 | Without inspecting current code, I cannot tell exactly which units currently require development, however while each unit should have at least unit tests and there should be some overall integration testing, the primary focuses for integration testing should be log-in functionality, test user flows on the live website, and the API module. The primary focus for unit testing should be around the API and within each individual module. |
 | 3 | N/A |
 | 4 | Mostly answered in (2) & (5), yes, they are very clear. |
@@ -109,3 +109,12 @@ Details:
 
 ## Step 6: Analyze and summarize results.
 
+### Summary
+
+Both review groups were able to answer questions related to supporting development. Aside from decisions, Team 7 could not use the AD to identify architecturally significant requirements, due to missing information. Group 11 had a similar response. Neither group could use the document to evaluate the system based on the business goals it must satisfy.
+
+### Analysis
+
+Overall, the current AD supports development well, but new sections should be added to help support evaluation and identify architecturally significant requirements.
+
+The views included in the AD make the document fit for supporting development. While the AD captures decisions made well, it doesn't explicitly identify any requirements that influenced the architecture. New sections would need to be added to use the AD to see how the requirements shape the architecture. New sections would also need to be added to use the AD to evaluate the system against the business goals it must satisfy.
