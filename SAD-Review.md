@@ -1,7 +1,6 @@
 ## Step 1: Establish the purpose of the review.
 
 Purposes:
-
 * Review fitness for supporting development  
 * Review fitness for identifying architecturally significant requirements  
 * Review choice of framework and viewpoint  
@@ -12,9 +11,8 @@ Purposes:
 Subject: [https://github.com/SENG-350-2024-fall/Group2/wiki/SAD](https://github.com/SENG-350-2024-fall/Group2/wiki/SAD)
 
 ## Step 3: Build or adapt the appropriate question set(s).
-Questions:
 
-**Supporting Development**
+### Supporting Development
 
 1. Can you identify the full set of implementation units (element to be implemented)?  
 2. Can you determine which units require development (and integration and test) resources?  
@@ -24,7 +22,7 @@ Questions:
 6. Can you lay out a schedule for this development?  
 7. Can you lay out a schedule for an architectural prototype?
 
-**Identifying Architecturally Significant Requirements**
+### Identifying Architecturally Significant Requirements
 
 8. Are specific architecturally significant requirements (i.e., the sub-set of functional, quality attribute, and business requirements that “shape” the architecture under consideration) identified?   
 9. Are there remaining requirements that could come up later and have a significant impact on the architecture? (like names of classes or actors)  
@@ -34,7 +32,7 @@ Questions:
 13. Are there remaining architectural decisions or impacts (e.g., issues or problems that could come up during deployment, deferred decisions that need to be bound later)?  
 14. Do you understand how the AD will identify constraints and implementation responsibilities (e.g., delegated decisions)?
 
-**Supporting Evaluation**
+### Supporting Evaluation
 
 15. Are the business goals the system must satisfy clearly articulated and prioritized?  
 16. Is it clear how the business goals determine the requirements? Is there a mapping between business goals and requirements?  
