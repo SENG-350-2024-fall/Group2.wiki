@@ -24,3 +24,12 @@ See [Incremental Construction](https://github.com/SENG-350-2024-fall/Group2/wiki
 - Implemented the User display table and feature to add new users to the admin page
 - Implemented the ER display table on the admin page
 - Brainstormed and co-wrote the SAD review document
+### Menoa
+- Wrote Documentation Roadmap and Overview on SAD
+- Wrote Architecture Background on SAD
+
+- Wrote Module Views on SAD
+
+- Wrote C&C Views on SAD
+
+- Wrote Allocation Views on SAD
