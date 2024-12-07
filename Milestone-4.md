@@ -27,9 +27,6 @@ See [Incremental Construction](https://github.com/SENG-350-2024-fall/Group2/wiki
 ### Menoa
 - Wrote Documentation Roadmap and Overview on SAD
 - Wrote Architecture Background on SAD
-
 - Wrote Module Views on SAD
-
 - Wrote C&C Views on SAD
-
 - Wrote Allocation Views on SAD
